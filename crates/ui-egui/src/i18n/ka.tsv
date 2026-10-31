@@ -1,0 +1,4186 @@
+# Georgian (ka) catalog. Columns, separated by a TAB:  context <TAB> source <TAB> translation
+#
+#   context  empty                a plain UI string; `source` is the English text in the code
+#            @id                  a command id (e.g. file.saveAs): wins over the English text for
+#                                 that menu item, so one id can read differently from its twin
+#            @plural              `source` is "one|other" (English forms); the translation lists the
+#                                 language's forms separated by "|" (see `plural` in i18n/mod.rs)
+#            anything else        a disambiguating context passed to `tr_ctx`
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns.
+#   lines starting with # and blank lines are ignored.
+#
+# TEMPLATE: third-column values are English placeholders to replace with Georgian.
+# Do not leave the translation column empty — parse_entries rejects empty translations
+# (and bundled_catalogs_are_consistent fails). Omit a line entirely to fall back to English.
+# Clean-room: translate from the meaning of the English source; no proprietary localisation
+# resources. Keep product/tech names (PhotoCraft, ArtCraft, OpenType, CMYK, Lab …) in Latin;
+# keep the trailing "…" on dialog commands. Plural rule: one form (`plural_none`) — for
+# @plural rows, write a single form (not one|other). Placeholders like {n} and {file} must
+# appear in the translation exactly as in the English source (or in the chosen plural form).
+
+# Layer Mask Display Options (the layer mask rubylith's colour and opacity)
+
+# Channel Options and New Spot Channel (#3761)
+
+# Guide layout dialog
+
+# Custom print paper (#3820)
+
+# Select and Mask dialog labels
+# Field Blur pins (#3373)
+
+# Dialogs and panels
+
+# Layers-panel trash confirmation
+
+
+# Tool names, brush and style option tables
+
+# Templates with placeholders
+
+# Preferences (labels are generated from the setting names)
+
+# Added with the rebase onto the dock / brush picker work
+
+# Strings added to the UI after this catalog was first written (rebase onto main, 2026-10).
+# Gradient Editor window, opened from the options bar's gradient swatch.
+# Rendering mode and recovery
+# Camera Raw: contextual controls and window title
+
+
+
+
+
+
+# About ▸ Contributors / Models (credits)
+
+# Swatches panel
+# Layer Style > Blending Options (Advanced Blending)
+
+# Shared screen eyedropper and text Color Picker (#1128).
+
+# Fill dialog, layer style contours and Image Size
+
+
+
+# Layer colour labels.
+
+# Pattern Stamp tool
+
+# Painting symmetry presets.
+
+# Eyedropper Sample Size and Sample (#1649).
+
+# Color Picker warnings
+
+# Generated labels: filter/gallery parameter names, option choices and gallery names (camelCase keys shown as words) (added 2026-10, checked against the code)
+
+# Command, tool and menu names found in the code but not yet in this catalog (added 2026-10, checked against the code)
+
+# Remaining UI strings: hints, preferences, metadata fields, colour spaces, snapshots (added 2026-10, checked against the code)
+
+# Command id overrides
+
+
+# Shared Layer Style color picker
+# File Info ▸ Camera Data (read-only EXIF fields; "Make" is the camera maker, not the verb).
+# Shared panel docking
+# Edit › Content-Aware Fill workspace
+
+
+# Smart Filter editors
+# Select and Mask view modes (#1754)
+# Select and Mask Refine Edge Brush (#2972)
+
+# Color Sampler (added with the i18n coverage repair)
+
+# History panel menu (#2966)
+# History panel › History Options… (#2966)
+# Print dialog (#2697)
+# Counted status messages and labels (#3454; adapted from PR #3821)
+# View › Guides › New Guide… › Color
+
+# Actions panel: Load/Save Actions (.atn) and kept Photoshop steps
+
+# Actions panel: set folders, dialog toggle, Insert Stop
+# Batch / Image Processor
+
+# Liquify tool names (shown via tl!(tool.label()) in the UI, so they are not found by the static scan)
+
+# Panel menu items and section labels passed to tl!() as variables (channels panel, paths panel, layer style)
+
+# Character panel tooltip (shown once the tooltip helpers in type_tool.rs pass their text through tl!)
+
+# Glyphs panel "Show" categories (text/src/glyphs.rs; the dropdown passes them through tl!)
+
+# Dialog field labels generated from parameter names (Warp Text, Trim, Calculations, Apply Image; not seen by the tl! scanner)
+
+# Canvas background menu, Blend If labels and Advanced Blending options
+
+# Native Windows printing qualification
+# Restored rows (custom print paper #3820, brush presets, Vanishing Point help, brush panel menu)
+# PhotoCraft release checks.
+# History panel › History Brush source (#2966)
+# Bevel & Emboss shading controls.
+# Embedded Profile Mismatch: profile names beside the choices, Remember this choice
+# Darken / Lighten Interface (⇧⌘F1 / ⇧⌘F2)
+# Bevel & Emboss Technique.
+# View › Guides › right-click a guide
+
+# Image › Mode › Bitmap (#5559)
+# Free Transform: a new layer while the box is open (#5859)
+# Preferences › Performance › GPU Memory; the status bar and slow-redraw notice
+
+# DDS Options (#1327)
+
+# Color Table (.act) dialog
+
+# Graphics Adapter preference (#1885)
+
+# Styles panel: Import / Export Styles (.asl)
+# Actions: a step dialog holds a suspended recording (#7365)
+# Paragraph direction (TYPE-218-2)
+# Print preview image (#8236)
+# Color panel menu: modes, copy commands and colour ramps (#6000)
+
+# Pen draft after a refused commit (#7648)
+# Art History Brush (#213).
+# Smart Filter row actions (#1265)
+
+	Mask Options…	Mask Options…
+	Layer Mask Display Options…	Layer Mask Display Options…
+	Channel Color	Channel Color
+	Color Indicates:	Color Indicates:
+	Solidity:	Solidity:
+	Ink Characteristics	Ink Characteristics
+	Paper Width	Paper Width
+	Paper Height	Paper Height
+	Rows	Rows
+	Number	Number
+	Top:	Top:
+	Left:	Left:
+	Bottom:	Bottom:
+	Right:	Right:
+	Target:	Target:
+	Selected Artboards	Selected Artboards
+	Center Columns	Center Columns
+	Clear Existing Guides	Clear Existing Guides
+	Invalid guide layout	Invalid guide layout
+	Leave empty for automatic size	Leave empty for automatic size
+	5 Columns, 3 Rows	5 Columns, 3 Rows
+	8 Columns	8 Columns
+	12 Columns	12 Columns
+	File	File
+	Edit	Edit
+	Image	Image
+	Layer	Layer
+	Type	Type
+	Select	Select
+	Selected	Selected
+	Scope	Scope
+	Top Left	Top Left
+	Top Right	Top Right
+	Bottom Left	Bottom Left
+	Bottom Right	Bottom Right
+	Filter	Filter
+	View	View
+	Window	Window
+	Help	Help
+	(coming soon)	(coming soon)
+	New…	New…
+	New from Clipboard	New from Clipboard
+	Open…	Open…
+	Open As…	Open As…
+	Open EXR Parts…	Open EXR Parts…
+	Add beauty precomp from the AOVs	Add beauty precomp from the AOVs
+	Both	Both
+	Left	Left
+	Right	Right
+	Open Recent	Open Recent
+	Clear Recent Files	Clear Recent Files
+	Remove from Recent	Remove from Recent
+	Remove {name} from Recent	Remove {name} from Recent
+	Close	Close
+	Minimize	Minimize
+	Maximize	Maximize
+	Restore	Restore
+	Close All	Close All
+	Close Others	Close Others
+	Save	Save
+	Save As…	Save As…
+	Save a Copy…	Save a Copy…
+	{name} can't keep everything in this document	{name} can't keep everything in this document
+	Choose a format that keeps it, such as Photoshop (PSD), or save a copy.	Choose a format that keeps it, such as Photoshop (PSD), or save a copy.
+	Revert	Revert
+	Export	Export
+	Quick Export as PNG	Quick Export as PNG
+	Export As…	Export As…
+	Export Preferences…	Export Preferences…
+	Save for Web (Legacy)…	Save for Web (Legacy)…
+	Artboards to Files…	Artboards to Files…
+	Artboards to PDF…	Artboards to PDF…
+	Layers to Files…	Layers to Files…
+	Layer Comps to Files…	Layer Comps to Files…
+	Color Lookup Tables…	Color Lookup Tables…
+	Data Sets as Files…	Data Sets as Files…
+	Paths to Illustrator…	Paths to Illustrator…
+	Render Video…	Render Video…
+	Generate	Generate
+	Image Assets	Image Assets
+	Place Embedded…	Place Embedded…
+	Place Linked…	Place Linked…
+	Package…	Package…
+	Automate	Automate
+	Batch…	Batch…
+	Create Droplet…	Create Droplet…
+	Crop and Straighten Photos	Crop and Straighten Photos
+	Contact Sheet II…	Contact Sheet II…
+	Conditional Mode Change…	Conditional Mode Change…
+	Fit Image…	Fit Image…
+	Lens Correction…	Lens Correction…
+	Merge to HDR Pro…	Merge to HDR Pro…
+	Photomerge…	Photomerge…
+	Scripts	Scripts
+	Image Processor…	Image Processor…
+	Delete All Empty Layers	Delete All Empty Layers
+	Flatten All Layer Effects	Flatten All Layer Effects
+	Flatten All Masks	Flatten All Masks
+	Script Events Manager…	Script Events Manager…
+	Import	Import
+	Browse…	Browse…
+	Source Files	Source Files
+	Use:	Use:
+	Files	Files
+	Folder	Folder
+	Add Open Files	Add Open Files
+	Sort By Name	Sort By Name
+	Attempt to Automatically Align Source Images	Attempt to Automatically Align Source Images
+	Create Smart Object after Loading Layers	Create Smart Object after Loading Layers
+	Reveal in Finder	Reveal in Finder
+	Show in Explorer	Show in Explorer
+	Show in Folder	Show in Folder
+	File Info…	File Info…
+	Print…	Print…
+	Print One Copy	Print One Copy
+	Exit	Exit
+	Undo	Undo
+	Redo	Redo
+	Toggle Last State	Toggle Last State
+	Fade…	Fade…
+	Cut	Cut
+	Copy	Copy
+	Copy Merged	Copy Merged
+	Paste	Paste
+	Paste Special	Paste Special
+	Paste in Place	Paste in Place
+	Paste Into	Paste Into
+	Paste Outside	Paste Outside
+	Paste Lorem Ipsum	Paste Lorem Ipsum
+	Clear	Clear
+	Search…	Search…
+	Check Spelling…	Check Spelling…
+	Find and Replace Text…	Find and Replace Text…
+	Add to Dictionary	Add to Dictionary
+	No Spelling Suggestions	No Spelling Suggestions
+	Fill…	Fill…
+	Stroke…	Stroke…
+	Content-Aware Fill…	Content-Aware Fill…
+	Delete and Fill Selection	Delete and Fill Selection
+	Content-Aware Scale	Content-Aware Scale
+	Puppet Warp	Puppet Warp
+	Perspective Warp	Perspective Warp
+	Free Transform	Free Transform
+	Free Transform a Copy	Free Transform a Copy
+	Transform	Transform
+	Again	Again
+	Transform Again on a Copy	Transform Again on a Copy
+	Scale	Scale
+	Rotate	Rotate
+	Set horizontal skew	Set horizontal skew
+	Set vertical skew	Set vertical skew
+	Skew	Skew
+	Distort	Distort
+	Perspective	Perspective
+	Warp	Warp
+	Flip Horizontal	Flip Horizontal
+	Flip Vertical	Flip Vertical
+	Rotate 180°	Rotate 180°
+	Rotate 90° Clockwise	Rotate 90° Clockwise
+	Rotate 90° Counter Clockwise	Rotate 90° Counter Clockwise
+	180°	180°
+	90° Clockwise	90° Clockwise
+	90° Counter Clockwise	90° Counter Clockwise
+	Arbitrary…	Arbitrary…
+	Auto-Align Layers…	Auto-Align Layers…
+	Auto-Blend Layers…	Auto-Blend Layers…
+	Define Brush Preset…	Define Brush Preset…
+	Define Pattern…	Define Pattern…
+	Define Custom Shape…	Define Custom Shape…
+	Purge	Purge
+	Clipboard	Clipboard
+	Histories	Histories
+	Video Cache	Video Cache
+	All	All
+	Presets	Presets
+	Preset Manager…	Preset Manager…
+	Migrate Presets	Migrate Presets
+	Export/Import Presets…	Export/Import Presets…
+	Color Settings…	Color Settings…
+	Assign Profile…	Assign Profile…
+	Convert to Profile…	Convert to Profile…
+	Keyboard Shortcuts…	Keyboard Shortcuts…
+	Menus…	Menus…
+	Toolbar…	Toolbar…
+	Preferences	Preferences
+	General…	General…
+	Interface…	Interface…
+	Workspace…	Workspace…
+	Tools…	Tools…
+	History Log…	History Log…
+	File Handling…	File Handling…
+	Export…	Export…
+	Performance…	Performance…
+	Scratch Disks…	Scratch Disks…
+	Cursors…	Cursors…
+	Transparency & Gamut…	Transparency & Gamut…
+	Units & Rulers…	Units & Rulers…
+	Guides, Grid & Slices…	Guides, Grid & Slices…
+	Plug-ins…	Plug-ins…
+	Type…	Type…
+	Enhanced Controls…	Enhanced Controls…
+	Camera Raw…	Camera Raw…
+	Raw Defaults…	Raw Defaults…
+	Integrations…	Integrations…
+	AI Integrations…	AI Integrations…
+	Install Plug-in…	Install Plug-in…
+	Language Options	Language Options
+	Settings…	Settings…
+	Mode	Mode
+	Bitmap	Bitmap
+	Grayscale	Grayscale
+	Duotone	Duotone
+	Indexed Color	Indexed Color
+	RGB Color	RGB Color
+	CMYK Color	CMYK Color
+	Lab Color	Lab Color
+	Multichannel	Multichannel
+	8 Bits/Channel	8 Bits/Channel
+	8 bit	8 bit
+	Integer	Integer
+	16 Bits/Channel	16 Bits/Channel
+	16 bit	16 bit
+	32 Bits/Channel	32 Bits/Channel
+	32 bit (float)	32 bit (float)
+	Floating point	Floating point
+	Color Table…	Color Table…
+	Bitmap…	Bitmap…
+	Duotone…	Duotone…
+	Indexed Color…	Indexed Color…
+	Adjustments	Adjustments
+	Brightness/Contrast…	Brightness/Contrast…
+	Levels…	Levels…
+	Curves…	Curves…
+	Exposure…	Exposure…
+	Vibrance…	Vibrance…
+	Hue/Saturation…	Hue/Saturation…
+	Color Balance…	Color Balance…
+	Black & White…	Black & White…
+	Photo Filter…	Photo Filter…
+	Channel Mixer…	Channel Mixer…
+	Color Lookup…	Color Lookup…
+	Invert	Invert
+	Posterize…	Posterize…
+	Threshold…	Threshold…
+	Gradient Map…	Gradient Map…
+	Selective Color…	Selective Color…
+	Shadows/Highlights…	Shadows/Highlights…
+	HDR Toning…	HDR Toning…
+	Desaturate	Desaturate
+	Match Color…	Match Color…
+	Replace Color…	Replace Color…
+	Equalize	Equalize
+	Auto Tone	Auto Tone
+	Auto Contrast	Auto Contrast
+	Auto Color	Auto Color
+	Image Size…	Image Size…
+	Canvas Size…	Canvas Size…
+	Image Rotation	Image Rotation
+	Flip Canvas Horizontal	Flip Canvas Horizontal
+	Flip Canvas Vertical	Flip Canvas Vertical
+	Crop	Crop
+	Trim…	Trim…
+	Reveal All	Reveal All
+	Duplicate…	Duplicate…
+	Apply Image…	Apply Image…
+	Calculations…	Calculations…
+	Variables	Variables
+	Define…	Define…
+	Data Sets…	Data Sets…
+	Apply Data Set…	Apply Data Set…
+	Variable Data Sets…	Variable Data Sets…
+	Trap…	Trap…
+	Analysis	Analysis
+	Set Measurement Scale…	Set Measurement Scale…
+	Select Data Points…	Select Data Points…
+	Record Measurements	Record Measurements
+	Ruler Tool	Ruler Tool
+	Count Tool	Count Tool
+	Place Scale Marker…	Place Scale Marker…
+	Custom…	Custom…
+	New	New
+	Layer…	Layer…
+	Group…	Group…
+	Group from Layers…	Group from Layers…
+	New Group from Layers…	New Group from Layers…
+	Artboard…	Artboard…
+	Artboard from Group…	Artboard from Group…
+	Artboard from Layers…	Artboard from Layers…
+	Layer via Copy	Layer via Copy
+	Layer via Cut	Layer via Cut
+	Layer From Background…	Layer From Background…
+	Layer from Background…	Layer from Background…
+	Background From Layer	Background From Layer
+	New Shape Layer	New Shape Layer
+	New Type Layer	New Type Layer
+	New Fill Layer	New Fill Layer
+	New Adjustment Layer	New Adjustment Layer
+	New Layer Based Slice	New Layer Based Slice
+	New Smart Object via Copy	New Smart Object via Copy
+	New Blank Video Layer	New Blank Video Layer
+	New Video Layer from File…	New Video Layer from File…
+	Duplicate Layer…	Duplicate Layer…
+	Delete Layer	Delete Layer
+	Delete	Delete
+	Rename Layer	Rename Layer
+	Create Layer	Create Layer
+	Layer Style	Layer Style
+	Blending Options…	Blending Options…
+	Bevel & Emboss…	Bevel & Emboss…
+	Use Global Light	Use Global Light
+	Overprint	Overprint
+	Inner Shadow…	Inner Shadow…
+	Inner Glow…	Inner Glow…
+	Satin…	Satin…
+	Color Overlay…	Color Overlay…
+	Gradient Overlay…	Gradient Overlay…
+	Pattern Overlay…	Pattern Overlay…
+	Outer Glow…	Outer Glow…
+	Drop Shadow…	Drop Shadow…
+	Copy Layer Style	Copy Layer Style
+	Paste Layer Style	Paste Layer Style
+	Clear Layer Style	Clear Layer Style
+	Global Light…	Global Light…
+	Hide All Effects	Hide All Effects
+	Scale Effects…	Scale Effects…
+	Smart Filter	Smart Filter
+	Convert for Smart Filters	Convert for Smart Filters
+	Clear Smart Filters	Clear Smart Filters
+	Disable Smart Filters	Disable Smart Filters
+	Delete Filter Mask	Delete Filter Mask
+	Disable Filter Mask	Disable Filter Mask
+	Solid Color…	Solid Color…
+	Gradient…	Gradient…
+	Pattern…	Pattern…
+	Layer Mask	Layer Mask
+	Vector Mask	Vector Mask
+	Reveal Selection	Reveal Selection
+	Hide Selection	Hide Selection
+	Hide All	Hide All
+	From Transparency	From Transparency
+	Delete Vector Mask	Delete Vector Mask
+	Enable Layer Mask	Enable Layer Mask
+	Disable Layer Mask	Disable Layer Mask
+	Enable Vector Mask	Enable Vector Mask
+	Link Layer Mask	Link Layer Mask
+	Unlink Layer Mask	Unlink Layer Mask
+	Link Vector Mask	Link Vector Mask
+	Add Vector Mask	Add Vector Mask
+	Vector Mask from Current Path	Vector Mask from Current Path
+	Create Clipping Mask	Create Clipping Mask
+	Release Clipping Mask	Release Clipping Mask
+	Smart Objects	Smart Objects
+	Smart Object	Smart Object
+	Convert to Smart Object	Convert to Smart Object
+	Convert to Embedded	Convert to Embedded
+	Convert to Layers	Convert to Layers
+	Convert to Linked…	Convert to Linked…
+	Edit Contents	Edit Contents
+	Replace Contents…	Replace Contents…
+	Relink to File…	Relink to File…
+	Export Contents…	Export Contents…
+	Update Modified Content	Update Modified Content
+	Update All Modified Content	Update All Modified Content
+	Stack Mode	Stack Mode
+	Choose Stack Mode:	Choose Stack Mode:
+	Entropy	Entropy
+	Kurtosis	Kurtosis
+	Maximum	Maximum
+	Mean	Mean
+	Median	Median
+	Minimum	Minimum
+	Range	Range
+	Skewness	Skewness
+	Standard Deviation	Standard Deviation
+	Summation	Summation
+	Variance	Variance
+	Video Layers	Video Layers
+	Interpret Footage…	Interpret Footage…
+	Replace Footage…	Replace Footage…
+	Reload Frame	Reload Frame
+	Show Altered Video	Show Altered Video
+	Restore Frame	Restore Frame
+	Restore All Frames	Restore All Frames
+	Insert Blank Frame	Insert Blank Frame
+	Delete Frame	Delete Frame
+	Duplicate Frame	Duplicate Frame
+	Frame from Layers	Frame from Layers
+	Video Frames to Layers…	Video Frames to Layers…
+	Rasterize	Rasterize
+	Rasterize Type	Rasterize Type
+	Rasterize Type Layer	Rasterize Type Layer
+	Rasterize Shape	Rasterize Shape
+	New Guide Layout…	New Guide Layout…
+	New Guides From Shape	New Guides From Shape
+	Lock Layers…	Lock Layers…
+	Link Layers	Link Layers
+	Select Linked Layers	Select Linked Layers
+	Merge Layers	Merge Layers
+	Merge Down	Merge Down
+	Merge Group	Merge Group
+	Merge Visible	Merge Visible
+	Stamp Visible	Stamp Visible
+	Select Layer Above	Select Layer Above
+	Select Layer Below	Select Layer Below
+	Select Top Layer	Select Top Layer
+	Select Bottom Layer	Select Bottom Layer
+	Add Layer Above to Selection	Add Layer Above to Selection
+	Add Layer Below to Selection	Add Layer Below to Selection
+	Stamp Down	Stamp Down
+	Flatten Image	Flatten Image
+	Matting	Matting
+	Color Decontaminate…	Color Decontaminate…
+	Remove Black Matte	Remove Black Matte
+	Remove White Matte	Remove White Matte
+	Defringe…	Defringe…
+	Group Layers	Group Layers
+	Ungroup Layers	Ungroup Layers
+	Hide Layers	Hide Layers
+	Arrange	Arrange
+	Bring to Front	Bring to Front
+	Bring Forward	Bring Forward
+	Send Backward	Send Backward
+	Send to Back	Send to Back
+	Reverse	Reverse
+	Combine Shapes	Combine Shapes
+	Unite Shapes	Unite Shapes
+	Subtract Front Shape	Subtract Front Shape
+	Intersect Shape Areas	Intersect Shape Areas
+	Exclude Overlapping Shapes	Exclude Overlapping Shapes
+	Merge Shape Components	Merge Shape Components
+	Path operations	Path operations
+	Align	Align
+	Top Edges	Top Edges
+	Vertical Centers	Vertical Centers
+	Bottom Edges	Bottom Edges
+	Left Edges	Left Edges
+	Horizontal Centers	Horizontal Centers
+	Right Edges	Right Edges
+	Distribute	Distribute
+	Vertically	Vertically
+	Horizontally	Horizontally
+	Layer Edges	Layer Edges
+	Isolate Layers	Isolate Layers
+	Layer Content Options…	Layer Content Options…
+	Fill Content	Fill Content
+	Deselect Layers	Deselect Layers
+	Find Layers	Find Layers
+	Layer Comps	Layer Comps
+	Layers	Layers
+	All Layers	All Layers
+	Hidden Layers	Hidden Layers
+	Mask All Objects	Mask All Objects
+	Subject	Subject
+	Sky	Sky
+	Panels	Panels
+	Character Panel	Character Panel
+	Paragraph Panel	Paragraph Panel
+	Character Styles Panel	Character Styles Panel
+	Paragraph Styles Panel	Paragraph Styles Panel
+	Glyphs Panel	Glyphs Panel
+	Anti-Alias	Anti-Alias
+	Sharp	Sharp
+	Crisp	Crisp
+	Strong	Strong
+	Smooth	Smooth
+	Windows LCD	Windows LCD
+	Windows	Windows
+	Orientation	Orientation
+	Horizontal	Horizontal
+	Vertical	Vertical
+	OpenType	OpenType
+	Standard Ligatures	Standard Ligatures
+	Contextual Alternates	Contextual Alternates
+	Discretionary Ligatures	Discretionary Ligatures
+	Swash	Swash
+	Oldstyle	Oldstyle
+	Stylistic Alternates	Stylistic Alternates
+	Titling Alternates	Titling Alternates
+	Ornaments	Ornaments
+	Ordinals	Ordinals
+	Fractions	Fractions
+	Create Work Path	Create Work Path
+	Convert to Shape	Convert to Shape
+	Warp Text…	Warp Text…
+	Convert to Point Text	Convert to Point Text
+	Convert to Paragraph Text	Convert to Paragraph Text
+	Default Features	Default Features
+	East Asian Features	East Asian Features
+	Middle Eastern Features	Middle Eastern Features
+	Middle Eastern & South Asian Composer	Middle Eastern & South Asian Composer
+	Update All Text Layers	Update All Text Layers
+	Replace All Missing Fonts	Replace All Missing Fonts
+	Resolve Missing Fonts…	Resolve Missing Fonts…
+	Font Preview Size	Font Preview Size
+	None	None
+	Small	Small
+	Medium	Medium
+	Large	Large
+	Extra Large	Extra Large
+	Huge	Huge
+	Load Default Type Styles	Load Default Type Styles
+	Save Default Type Styles	Save Default Type Styles
+	Deselect	Deselect
+	Reselect	Reselect
+	Inverse	Inverse
+	Inverse Selection	Inverse Selection
+	Similar	Similar
+	Color Range…	Color Range…
+	Focus Area…	Focus Area…
+	Select and Mask…	Select and Mask…
+	Smart Radius	Smart Radius
+	Shift Edge	Shift Edge
+	Decontaminate	Decontaminate
+	Output	Output
+	Refine Edge	Refine Edge
+	Modify	Modify
+	Border…	Border…
+	Smooth…	Smooth…
+	Expand…	Expand…
+	Contract…	Contract…
+	Feather…	Feather…
+	Grow	Grow
+	Transform Selection	Transform Selection
+	Edit in Quick Mask Mode	Edit in Quick Mask Mode
+	Load Selection…	Load Selection…
+	Save Selection…	Save Selection…
+	Match All	Match All
+	Last Filter	Last Filter
+	Filter Gallery…	Filter Gallery…
+	Adaptive Wide Angle…	Adaptive Wide Angle…
+	Camera Raw Filter…	Camera Raw Filter…
+	Liquify…	Liquify…
+	Vanishing Point…	Vanishing Point…
+	Blur	Blur
+	Blur Gallery	Blur Gallery
+	Field Blur…	Field Blur…
+	No pin selected	No pin selected
+	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.
+	Drag the handles on the outline to resize and turn it, the square to round its corners, and the dots inside to set where the blur starts.	Drag the handles on the outline to resize and turn it, the square to round its corners, and the dots inside to set where the blur starts.
+	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.
+	Drag the handles on the outline to resize and turn it; the ring sets the blur angle.	Drag the handles on the outline to resize and turn it; the ring sets the blur angle.
+	Iris Blur…	Iris Blur…
+	Tilt-Shift…	Tilt-Shift…
+	Path Blur…	Path Blur…
+	Spin Blur…	Spin Blur…
+	Blur More	Blur More
+	Box Blur…	Box Blur…
+	Gaussian Blur…	Gaussian Blur…
+	Lens Blur…	Lens Blur…
+	Motion Blur…	Motion Blur…
+	Radial Blur…	Radial Blur…
+	Shape Blur…	Shape Blur…
+	Smart Blur…	Smart Blur…
+	Surface Blur…	Surface Blur…
+	Average	Average
+	Displace…	Displace…
+	Pinch…	Pinch…
+	Polar Coordinates…	Polar Coordinates…
+	Ripple…	Ripple…
+	Shear…	Shear…
+	Spherize…	Spherize…
+	Twirl…	Twirl…
+	Wave…	Wave…
+	ZigZag…	ZigZag…
+	Noise	Noise
+	Add Noise…	Add Noise…
+	Despeckle	Despeckle
+	Dust & Scratches…	Dust & Scratches…
+	Median…	Median…
+	Reduce Noise…	Reduce Noise…
+	Pixelate	Pixelate
+	Color Halftone…	Color Halftone…
+	Crystallize…	Crystallize…
+	Facet	Facet
+	Fragment	Fragment
+	Mezzotint…	Mezzotint…
+	Mosaic…	Mosaic…
+	Pointillize…	Pointillize…
+	Render	Render
+	Clouds	Clouds
+	Difference Clouds	Difference Clouds
+	Fibers…	Fibers…
+	Flame…	Flame…
+	Lens Flare…	Lens Flare…
+	Lighting Effects…	Lighting Effects…
+	Relight…	Relight…
+	Picture Frame…	Picture Frame…
+	Tree…	Tree…
+	Sharpen	Sharpen
+	Sharpen Edges	Sharpen Edges
+	Sharpen More	Sharpen More
+	Smart Sharpen…	Smart Sharpen…
+	Unsharp Mask…	Unsharp Mask…
+	High Pass…	High Pass…
+	Stylize	Stylize
+	Diffuse…	Diffuse…
+	Emboss…	Emboss…
+	Extrude…	Extrude…
+	Find Edges	Find Edges
+	Oil Paint…	Oil Paint…
+	Solarize	Solarize
+	Tiles…	Tiles…
+	Trace Contour…	Trace Contour…
+	Wind…	Wind…
+	Video	Video
+	De-Interlace…	De-Interlace…
+	NTSC Colors	NTSC Colors
+	Other	Other
+	Maximum…	Maximum…
+	Minimum…	Minimum…
+	Offset…	Offset…
+	Plug-ins	Plug-ins
+	Proof Setup	Proof Setup
+	Proof Colors	Proof Colors
+	Gamut Warning	Gamut Warning
+	Working CMYK	Working CMYK
+	Working Cyan Plate	Working Cyan Plate
+	Working Magenta Plate	Working Magenta Plate
+	Working Yellow Plate	Working Yellow Plate
+	Working Black Plate	Working Black Plate
+	Working CMY Plate	Working CMY Plate
+	Legacy Macintosh RGB	Legacy Macintosh RGB
+	Internet Standard RGB	Internet Standard RGB
+	Monitor RGB	Monitor RGB
+	Color Blindness — Protanopia-type	Color Blindness — Protanopia-type
+	Color Blindness — Deuteranopia-type	Color Blindness — Deuteranopia-type
+	Zoom In	Zoom In
+	Zoom Out	Zoom Out
+	Fit on Screen	Fit on Screen
+	Fit Layer(s) on Screen	Fit Layer(s) on Screen
+	Fit Artboard on Screen	Fit Artboard on Screen
+	100%	100%
+	105%	105%
+	110%	110%
+	115%	115%
+	120%	120%
+	200%	200%
+	75%	75%
+	80%	80%
+	85%	85%
+	90%	90%
+	95%	95%
+	125%	125%
+	150%	150%
+	175%	175%
+	250%	250%
+	300%	300%
+	Print Size	Print Size
+	Pixel Aspect Ratio	Pixel Aspect Ratio
+	Pixel Aspect Ratio Correction	Pixel Aspect Ratio Correction
+	Custom Pixel Aspect Ratio…	Custom Pixel Aspect Ratio…
+	Square	Square
+	D1/DV NTSC (0.91)	D1/DV NTSC (0.91)
+	D1/DV NTSC Widescreen (1.21)	D1/DV NTSC Widescreen (1.21)
+	D1/DV PAL (1.09)	D1/DV PAL (1.09)
+	D1/DV PAL Widescreen (1.46)	D1/DV PAL Widescreen (1.46)
+	Anamorphic 2:1 (2)	Anamorphic 2:1 (2)
+	HDV 1080/DVCPRO HD 720 (1.33)	HDV 1080/DVCPRO HD 720 (1.33)
+	DVCPRO HD 1080/HDV 1080 (1.5)	DVCPRO HD 1080/HDV 1080 (1.5)
+	32-bit Preview Options…	32-bit Preview Options…
+	Screen Mode	Screen Mode
+	Standard Screen Mode	Standard Screen Mode
+	Full Screen Mode With Menu Bar	Full Screen Mode With Menu Bar
+	Full Screen Mode	Full Screen Mode
+	Cycle Screen Mode	Cycle Screen Mode
+	Show	Show
+	Extras	Extras
+	Selection Edges	Selection Edges
+	Target Path	Target Path
+	Current Path	Current Path
+	Grid	Grid
+	Guides	Guides
+	Canvas Guides	Canvas Guides
+	Artboard Guides	Artboard Guides
+	Count	Count
+	Smart Guides	Smart Guides
+	Slices	Slices
+	Notes	Notes
+	Pixel Grid	Pixel Grid
+	Pixel Art	Pixel Art
+	Pixel Art Preview	Pixel Art Preview
+	Pattern Preview	Pattern Preview
+	Brush Preview	Brush Preview
+	Mesh	Mesh
+	Edit Pins	Edit Pins
+	Document Bounds	Document Bounds
+	Show Extras Options…	Show Extras Options…
+	Rulers	Rulers
+	Snap	Snap
+	Snap To	Snap To
+	Lock Guides	Lock Guides
+	Clear Guides	Clear Guides
+	Clear Selected Artboard Guides	Clear Selected Artboard Guides
+	Clear Canvas Guides	Clear Canvas Guides
+	New Guide…	New Guide…
+	Lock Slices	Lock Slices
+	Clear Slices	Clear Slices
+	Match Zoom	Match Zoom
+	Match Location	Match Location
+	Match Rotation	Match Rotation
+	Cascade	Cascade
+	Tile	Tile
+	Tile All Horizontally	Tile All Horizontally
+	Tile All Vertically	Tile All Vertically
+	2-up Horizontal	2-up Horizontal
+	2-up Vertical	2-up Vertical
+	3-up Horizontal	3-up Horizontal
+	3-up Stacked	3-up Stacked
+	3-up Vertical	3-up Vertical
+	4-up	4-up
+	6-up	6-up
+	Consolidate All to Tabs	Consolidate All to Tabs
+	Float in Window	Float in Window
+	Float All in Windows	Float All in Windows
+	New Window for Document	New Window for Document
+	Workspace	Workspace
+	Essentials	Essentials
+	Graphic and Web	Graphic and Web
+	Painting	Painting
+	Photography	Photography
+	New Workspace…	New Workspace…
+	Delete Workspace…	Delete Workspace…
+	Reset Workspace	Reset Workspace
+	Reset Tool	Reset Tool
+	Reset All Tools	Reset All Tools
+	Reset all tools to their default settings?	Reset all tools to their default settings?
+	Lock Workspace	Lock Workspace
+	Theme	Theme
+	Pro Theme	Pro Theme
+	Pro Medium Gray Theme	Pro Medium Gray Theme
+	Pro Light Gray Theme	Pro Light Gray Theme
+	Pro Light Theme	Pro Light Theme
+	Studio Theme	Studio Theme
+	Studio Light Theme	Studio Light Theme
+	Adwaita Light Theme	Adwaita Light Theme
+	Adwaita Dark Theme	Adwaita Dark Theme
+	Classic Theme	Classic Theme
+	Solarized dark	Solarized dark
+	Solarized Dark Theme	Solarized Dark Theme
+	Breeze dark	Breeze dark
+	Breeze Dark Theme	Breeze Dark Theme
+	Breeze light	Breeze light
+	Breeze Light Theme	Breeze Light Theme
+	Soft dark	Soft dark
+	Soft light	Soft light
+	Soft Dark Theme	Soft Dark Theme
+	Soft Light Theme	Soft Light Theme
+	Next Theme	Next Theme
+	Actions	Actions
+	Brush Settings	Brush Settings
+	Brushes	Brushes
+	Channels	Channels
+	Character	Character
+	Character Styles	Character Styles
+	Clone Source	Clone Source
+	Color	Color
+	Glyphs	Glyphs
+	Gradients	Gradients
+	Histogram	Histogram
+	History	History
+	Info	Info
+	Measurement Log	Measurement Log
+	Modifier Keys	Modifier Keys
+	Navigator	Navigator
+	Options	Options
+	Paragraph	Paragraph
+	Paragraph Styles	Paragraph Styles
+	Paths	Paths
+	Patterns	Patterns
+	Properties	Properties
+	Shapes	Shapes
+	Styles	Styles
+	Swatches	Swatches
+	Timeline	Timeline
+	Tool Presets	Tool Presets
+	Tools	Tools
+	About PhotoCraft	About PhotoCraft
+	PhotoCraft Website	PhotoCraft Website
+	PhotoCraft on GitHub	PhotoCraft on GitHub
+	ArtCraft Website	ArtCraft Website
+	Join the ArtCraft Discord…	Join the ArtCraft Discord…
+	Report an Issue…	Report an Issue…
+	WIA Support…	WIA Support…
+	Apply	Apply
+	HSB/HSL	HSB/HSL
+	Invert…	Invert…
+	Load Files into Stack…	Load Files into Stack…
+	Motion	Motion
+	Notes…	Notes…
+	Other…	Other…
+	Remove Warp Split	Remove Warp Split
+	Shape	Shape
+	Split Warp Crosswise	Split Warp Crosswise
+	Split Warp Horizontally	Split Warp Horizontally
+	Split Warp Vertically	Split Warp Vertically
+	Statistics…	Statistics…
+	Refine Strokes	Refine Strokes
+	Edits	Edits
+@plural	{n} item|{n} items	{n} items
+	Auto	Auto
+	(print to the printer)	(print to the printer)
+	+ Add variable	+ Add variable
+	30 frames @ 30 fps	30 frames @ 30 fps
+	3D LUT File	3D LUT File
+	Absolute	Absolute
+	Absolute Colorimetric	Absolute Colorimetric
+	Action	Action
+	Adaptive	Adaptive
+	Adaptive Wide Angle isn't open	Adaptive Wide Angle isn't open
+	Add	Add
+	Add Layer Mask	Add Layer Mask
+	Add Stop	Add Stop
+	Add a layer style	Add a layer style
+	Move effect up	Move effect up
+	Move effect down	Move effect down
+	Delete effect	Delete effect
+	Add a mask  (from the selection; {key} inverts)	Add a mask  (from the selection; {key} inverts)
+	Add an adjustment	Add an adjustment
+	Add disk	Add disk
+	Add space after paragraph	Add space after paragraph
+	Add space before paragraph	Add space before paragraph
+	Add to Sample	Add to Sample
+	Add to selection  ({key})	Add to selection  ({key})
+	Adjust for Zoom	Adjust for Zoom
+	Adjustment visible	Adjustment visible
+	Adobe RGB (1998) compatible	Adobe RGB (1998) compatible
+	Align and Distribute	Align and Distribute
+	Align and distribute	Align and distribute
+	Align horizontal centers	Align horizontal centers
+	Align left edges	Align left edges
+	Align right edges	Align right edges
+	Aligned	Aligned
+	All Caps	All Caps
+	All Slices	All Slices
+	All User Slices	All User Slices
+	All shortcuts reset to PhotoCraft defaults.	All shortcuts reset to PhotoCraft defaults.
+	Alt	Alt
+	Alt-click to define a source point to clone from	Alt-click to define a source point to clone from
+	Always use pressure for opacity	Always use pressure for opacity
+	Always use pressure for size	Always use pressure for size
+	Amount	Amount
+	Anchor:	Anchor:
+	Angle	Angle
+	Angle Gradient	Angle Gradient
+	Angle Jitter	Angle Jitter
+	Answer the unsaved-changes prompt first	Answer the unsaved-changes prompt first
+	Anti-alias	Anti-alias
+	Appearance	Appearance
+	Appearance (Layer Style)	Appearance (Layer Style)
+	Apply Layer Mask	Apply Layer Mask
+	Add Mask to Selection	Add Mask to Selection
+	Subtract Mask from Selection	Subtract Mask from Selection
+	Intersect Mask with Selection	Intersect Mask with Selection
+	Apply Per Tip	Apply Per Tip
+	Apply next selected layer comp	Apply next selected layer comp
+	Apply previous selected layer comp	Apply previous selected layer comp
+	Artboard	Artboard
+	Artboard Background Color	Artboard Background Color
+	Assign working space	Assign working space
+	Author:	Author:
+	Auto Hide	Auto Hide
+	Auto-Select:	Auto-Select:
+	Automatically level near-horizontal line segments	Automatically level near-horizontal line segments
+	Automatically straighten and level	Automatically straighten and level
+	Automatically straighten near-vertical line segments	Automatically straighten near-vertical line segments
+	Background	Background
+	Background Color	Background Color
+	Background Contents	Background Contents
+	Custom background color	Custom background color
+	Balance	Balance
+	Baseline	Baseline
+	Baseline shift	Baseline shift
+	Basic	Basic
+	Before (Y)	Before (Y)
+	Save Settings…	Save Settings…
+	Load Settings…	Load Settings…
+	Save these settings as a Camera Raw .xmp file	Save these settings as a Camera Raw .xmp file
+	Load settings from a Camera Raw .xmp file	Load settings from a Camera Raw .xmp file
+	Loaded Camera Raw settings from {file}	Loaded Camera Raw settings from {file}
+	Loaded Camera Raw settings from {file} ({n} not supported)	Loaded Camera Raw settings from {file} ({n} not supported)
+	Begin recording	Begin recording
+	Bend:	Bend:
+	Bicubic	Bicubic
+	Bicubic (smooth gradients)	Bicubic (smooth gradients)
+	Automatic	Automatic
+	Bicubic Smoother (enlargement)	Bicubic Smoother (enlargement)
+	Bicubic Sharper (reduction)	Bicubic Sharper (reduction)
+	Bilinear	Bilinear
+	Black	Black
+	Black & White	Black & White
+	Black Point Compensation	Black Point Compensation
+	Black, White	Black, White
+	Blacks	Blacks
+	Blending	Blending
+	Blending Options	Blending Options
+	Blue	Blue
+	Blue, Red, Yellow	Blue, Red, Yellow
+	Both Axes	Both Axes
+	Bottom	Bottom
+	Brightness	Brightness
+	Brightness Jitter	Brightness Jitter
+	Brightness/Contrast	Brightness/Contrast
+	Bring the selected pin forward	Bring the selected pin forward
+	Brush Preset picker	Brush Preset picker
+	Brush Reconstruct Options	Brush Reconstruct Options
+	Brush Tool Options	Brush Tool Options
+	Cache Level:	Cache Level:
+	Camera Raw isn't open	Camera Raw isn't open
+	Cancel	Cancel
+	Cancel (Esc)	Cancel (Esc)
+	Manage submitted jobs in the system print queue	Manage submitted jobs in the system print queue
+	Cancel any current edits (Esc)	Cancel any current edits (Esc)
+	Cancel current crop operation  (Esc)	Cancel current crop operation  (Esc)
+	Cancel transform (Esc)	Cancel transform (Esc)
+	Cancel warp (Esc)	Cancel warp (Esc)
+	Canvas	Canvas
+	Canvas extension color:	Canvas extension color:
+	Capture	Capture
+	Capture the visibility, position and style of every layer with + below, then switch between versions.	Capture the visibility, position and style of every layer with + below, then switch between versions.
+	Catch-up on Stroke End	Catch-up on Stroke End
+	Center	Center
+	Center Crop Marks	Center Crop Marks
+	Center text	Center text
+	Change	Change
+	Change All	Change All
+	Change Screen Mode  (F)	Change Screen Mode  (F)
+	Change To:	Change To:
+	Channel Mixer	Channel Mixer
+	Channel:	Channel:
+	Check All Layers	Check All Layers
+	Check Spelling	Check Spelling
+	Clarity	Clarity
+	Clear All	Clear All
+	Clear Override	Clear Override
+	Clear Samples	Clear Samples
+	Click sets foreground · right-click sets background	Click sets foreground · right-click sets background
+	Click the first point or press {key} to close · Esc cancels	Click the first point or press {key} to close · Esc cancels
+	Click to add a point · drag off or {key}-click or Delete to remove	Click to add a point · drag off or {key}-click or Delete to remove
+	Click to apply, {key}-click to clear overrides, double-click for Style Options	Click to apply, {key}-click to clear overrides, double-click for Style Options
+	Click to edit the gradient	Click to edit the gradient
+	Click to restore the current colour	Click to restore the current colour
+	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out
+	Click with the Note tool to add a note.	Click with the Note tool to add a note.
+	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel
+	Click: corner · Drag: smooth · {alt}-drag: break handle · Click or drag first point: close · {key} finish · Esc cancel	Click: corner · Drag: smooth · {alt}-drag: break handle · Click or drag first point: close · {key} finish · Esc cancel
+	Clip to layer below	Clip to layer below
+	Clipped	Clipped
+	Close Style Options	Close Style Options
+	Cmd	Cmd
+	Coated CMYK	Coated CMYK
+	Color & Swatches	Color & Swatches
+	Color Balance	Color Balance
+	Color Detail	Color Detail
+	Color Grading	Color Grading
+	Color Lookup	Color Lookup
+	Color Management	Color Management
+	Color Mixer	Color Mixer
+	Color Mode	Color Mode
+	Color Priority	Color Priority
+	Color Range preview	Color Range preview
+	Color:	Color:
+	Colorize	Colorize
+	Colors	Colors
+	Commit Perspective Warp ({key})	Commit Perspective Warp ({key})
+	Commit Puppet Warp ({key})	Commit Puppet Warp ({key})
+	Commit any current edits ({key})	Commit any current edits ({key})
+	Commit current crop operation  ({key})	Commit current crop operation  ({key})
+	Commit transform ({key})	Commit transform ({key})
+	Commit warp ({key})	Commit warp ({key})
+	Constant	Constant
+	Constrain proportions	Constrain proportions
+	Contact Sheet II	Contact Sheet II
+	Content-Aware	Content-Aware
+	Contiguous	Contiguous
+	Contrast	Contrast
+	Control:	Control:
+	Convert to sRGB	Convert to sRGB
+	Copies	Copies
+	Copper	Copper
+	Copyright	Copyright
+	Copyright and Contact Info	Copyright and Contact Info
+	Corner Crop Marks	Corner Crop Marks
+	Corner radius	Corner radius
+	Correction	Correction
+	Count Jitter	Count Jitter
+	Create	Create
+	Create Droplet	Create Droplet
+	Create Texture	Create Texture
+	Create Video Timeline	Create Video Timeline
+	Create a new count group	Create a new count group
+	Create a new document or open an existing file.	Create a new document or open an existing file.
+	Create a new group	Create a new group
+	Create a new layer	Create a new layer
+	Create new action	Create new action
+	Create new channel	Create new channel
+	Create new document from current state	Create new document from current state
+	Create new fill or adjustment layer	Create new fill or adjustment layer
+	Create new gradient	Create new gradient
+	Create new group	Create new group
+	Create new layer comp	Create new layer comp
+	Create new pattern from the selection	Create new pattern from the selection
+	Create new shape from the current path	Create new shape from the current path
+	Create new snapshot	Create new snapshot
+	From:	From:
+	Full Document	Full Document
+	Merged Layers	Merged Layers
+	Create new tool preset	Create new tool preset
+	Crop Factor	Crop Factor
+	Ctrl	Ctrl
+	Current & Below	Current & Below
+	Current Layer	Current Layer
+	Current Size	Current Size
+	Current Tool Only	Current Tool Only
+	Curve	Curve
+	Curves	Curves
+	Custom	Custom
+	Custom Shapes	Custom Shapes
+	Cyan	Cyan
+	Cyan  ·  Red	Cyan  ·  Red
+	Darken	Darken
+	Darks	Darks
+	Data Sets	Data Sets
+	Default	Default
+	Default colours (D)	Default colours (D)
+	Default printer	Default printer
+	Default restored.	Default restored.
+	Define	Define
+	Define at least one variable first.	Define at least one variable first.
+	Dehaze	Dehaze
+	Delete Cropped Pixels	Delete Cropped Pixels
+	Delete Group	Delete Group
+	Delete Layer Mask	Delete Layer Mask
+	Delete Layers	Delete Layers
+	Add Shortcut	Add Shortcut
+	Delete Shortcut	Delete Shortcut
+	Delete Timeline	Delete Timeline
+	Delete Tool Preset	Delete Tool Preset
+	Delete count group	Delete count group
+	Delete current channel	Delete current channel
+	Delete current state	Delete current state
+	Delete effect layer	Delete effect layer
+	Delete layer ‘{name}’?	Delete layer ‘{name}’?
+	Delete {count} layers? {names}	Delete {count} layers? {names}
+	Delete layer?	Delete layer?
+	The document is closed	The document is closed
+	The document or selected layers changed. Please request deletion again.	The document or selected layers changed. Please request deletion again.
+	Missing delete command	Missing delete command
+	Invalid delete command	Invalid delete command
+	Layer deleted, but confirmation preference could not be saved: {error}	Layer deleted, but confirmation preference could not be saved: {error}
+	Delete layer	Delete layer
+	Delete layer comp	Delete layer comp
+	Delete note	Delete note
+	Delete selected measurements	Delete selected measurements
+	Delete style	Delete style
+	Delete tool preset	Delete tool preset
+	Density	Density
+	Density:	Density:
+	Depth	Depth
+	Depth Jitter	Depth Jitter
+	Description	Description
+	Deselect All	Deselect All
+	Detail	Detail
+	Diamond Gradient	Diamond Gradient
+	Difference	Difference
+	Diffusion	Diffusion
+	Discard the embedded profile (don't color manage)	Discard the embedded profile (don't color manage)
+	Discontiguous	Discontiguous
+	Discord	Discord
+	Dismiss	Dismiss
+	Display P3	Display P3
+	Display Text	Display Text
+	Dither	Dither
+	Divide…	Divide…
+	Document	Document
+	Don't Save	Don't Save
+	No	No
+	Yes	Yes
+	Done	Done
+	Dots	Dots
+	Drag a rectangle around the object	Drag a rectangle around the object
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.
+	Click: select anchor · Drag: move anchor, handle or segment · {shift}-click: add · {alt}-click: whole subpath	Click: select anchor · Drag: move anchor, handle or segment · {shift}-click: add · {alt}-click: whole subpath
+	Draw with the Pen tool (P) or make a work path from a selection.	Draw with the Pen tool (P) or make a work path from a selection.
+	Drop an image or PSD anywhere to open it.	Drop an image or PSD anywhere to open it.
+	Native file drag-and-drop is unavailable	Native file drag-and-drop is unavailable
+	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or copy the image in your file manager and paste it with {paste}.
+	To drop files, start PhotoCraft under XWayland: `{command}`	To drop files, start PhotoCraft under XWayland: `{command}`
+	Or set Preferences › Performance › Linux display server to X11: PhotoCraft then always starts under XWayland.	Or set Preferences › Performance › Linux display server to X11: PhotoCraft then always starts under XWayland.
+	Edit › Paste	Edit › Paste
+	Duplicate Layers…	Duplicate Layers…
+	Duplicate style	Duplicate style
+	Edit Toolbar…	Edit Toolbar…
+	Use File › Open, or paste a copied image with {paste}.	Use File › Open, or paste a copied image with {paste}.
+	Edit in Quick Mask Mode  (Q)	Edit in Quick Mask Mode  (Q)
+	Edit in Standard Mode  (Q)	Edit in Standard Mode  (Q)
+	Effects	Effects
+	Embed Color Profile	Embed Color Profile
+	Embedded Profile Mismatch	Embedded Profile Mismatch
+	Enable airbrush-style build-up effects	Enable airbrush-style build-up effects
+	Enhance Edge	Enhance Edge
+	Entire Font	Entire Font
+	Exact	Exact
+	Expansion:	Expansion:
+	Export Presets	Export Presets
+	Export selected measurements (CSV)	Export selected measurements (CSV)
+	Exposure	Exposure
+	Exposure and Gamma	Exposure and Gamma
+	Exposure:	Exposure:
+	Eyedropper	Eyedropper
+	Factor:	Factor:
+	Faux Bold	Faux Bold
+	Faux Italic	Faux Italic
+	Feather	Feather
+	Fewer Points	Fewer Points
+	File Settings	File Settings
+	Fill	Fill
+	Fill:	Fill:
+	Filter for adjustment layers	Filter for adjustment layers
+	Filter for pixel layers	Filter for pixel layers
+	Filter for shape layers	Filter for shape layers
+	Filter for smart objects	Filter for smart objects
+	Filter for type layers	Filter for type layers
+	Filter:	Filter:
+	Finger Painting	Finger Painting
+	Fisheye	Fisheye
+	Fit	Fit
+	Fit Screen	Fit Screen
+	Fill Screen	Fill Screen
+	Fit in View	Fit in View
+	Fixed	Fixed
+	Fixed Ratio	Fixed Ratio
+	Fixed Size	Fixed Size
+	Flip	Flip
+	Flip X	Flip X
+	Flip X Jitter	Flip X Jitter
+	Flip Y	Flip Y
+	Flip Y Jitter	Flip Y Jitter
+	Flow	Flow
+	Flow Jitter	Flow Jitter
+	Focal Length	Focal Length
+	Font	Font
+	Font Size:	Font Size:
+	Font size	Font size
+	Foreground	Foreground
+	Foreground to Background	Foreground to Background
+	Foreground/Background Jitter	Foreground/Background Jitter
+	Format	Format
+	Frame from Layers…	Frame from Layers…
+	Free	Free
+	Full Spherical	Full Spherical
+	Fuzziness:	Fuzziness:
+	GPU	GPU
+	Gamma Correction	Gamma Correction
+	Gamma:	Gamma:
+	Global	Global
+	Glow Color	Glow Color
+	Gradient Map	Gradient Map
+	Grain	Grain
+	Gray	Gray
+	Gray Gamma 2.2	Gray Gamma 2.2
+	Green	Green
+	Group	Group
+	Hardness	Hardness
+	Heart	Heart
+	Height	Height
+	Height:	Height:
+	Hide Auto Slices	Hide Auto Slices
+	Hide Properties	Hide Properties
+	Highlight Compression	Highlight Compression
+	Highlight Priority	Highlight Priority
+	Highlights	Highlights
+	Home	Home
+	Horizontal scale	Horizontal scale
+	Hue	Hue
+	Hue Jitter	Hue Jitter
+	Hue/Saturation	Hue/Saturation
+	Hyphenate	Hyphenate
+	Ignore	Ignore
+	Ignore All	Ignore All
+	Image Size	Image Size
+	Import Brushes…	Import Brushes…
+	Gradient Preset Options	Gradient Preset Options
+	Import .GRD	Import .GRD
+	Choose a gradient file (.grd).	Choose a gradient file (.grd).
+	Import brushes (.abr)	Import brushes (.abr)
+	Import Presets	Import Presets
+	Imported	Imported
+	Indent First	Indent First
+	Indent Left	Indent Left
+	Indent Right	Indent Right
+	Indent first line	Indent first line
+	Indent left margin	Indent left margin
+	Indent right margin	Indent right margin
+	Input:	Input:
+	Inside	Inside
+	Interlaced	Interlaced
+	Interpolation:	Interpolation:
+	Intersect with selection  ({key})	Intersect with selection  ({key})
+	Invert All	Invert All
+	Invert has no settings.	Invert has no settings.
+	Italic	Italic
+	Join us on Discord	Join us on Discord
+	Justify all	Justify all
+	Justify last centered	Justify last centered
+	Justify last left	Justify last left
+	Justify last right	Justify last right
+	Kerning	Kerning
+	Keyboard Shortcuts	Keyboard Shortcuts
+	Keyboard Shortcuts and Menus	Keyboard Shortcuts and Menus
+	Kind	Kind
+	Label Size	Label Size
+	Labels	Labels
+	Lanczos (sharp)	Lanczos (sharp)
+	Landscape	Landscape
+	Last Document State	Last Document State
+	Layout	Layout
+	Leading	Leading
+	Leading (set to the font size × auto-leading when Auto)	Leading (set to the font size × auto-leading when Auto)
+	Leave as is (don't color manage)	Leave as is (don't color manage)
+	Left align text	Left align text
+	Length:	Length:
+	Level	Level
+	Levels	Levels
+	Lighten	Lighten
+	Lightness	Lightness
+	Lights	Lights
+	Limits:	Limits:
+	Linear Gradient	Linear Gradient
+	Link layers	Link layers
+	Link width and height	Link width and height
+	Liquify is not open	Liquify is not open
+	Load	Load
+	Load 3D LUT…	Load 3D LUT…
+	Load channel as selection	Load channel as selection
+	Load…	Load…
+	Localized Color Clusters	Localized Color Clusters
+	Lock	Lock
+	Lock all	Lock all
+	Lock image pixels	Lock image pixels
+	Lock layer	Lock layer
+	Lock position	Lock position
+	Lock transparent pixels	Lock transparent pixels
+	Lock:	Lock:
+	Logical Length:	Logical Length:
+	Logical Units:	Logical Units:
+	Luminance	Luminance
+	Luminance Detail	Luminance Detail
+	Magenta	Magenta
+	Magenta  ·  Green	Magenta  ·  Green
+	Maintain aspect ratio	Maintain aspect ratio
+	Marker Size	Marker Size
+	Mask All	Mask All
+	Mask Options	Mask Options
+	Masking	Masking
+	Master	Master
+	Matte	Matte
+	Median:	Median:
+	Menus	Menus
+	Mesh Size	Mesh Size
+	Metadata	Metadata
+	Metrics	Metrics
+	Midpoint	Midpoint
+	Midtones	Midtones
+	Midtones from:	Midtones from:
+	Midtones to:	Midtones to:
+	Minimum Depth	Minimum Depth
+	Minimum Diameter	Minimum Diameter
+	Minimum Roundness	Minimum Roundness
+	Mode:	Mode:
+	Monochrome	Monochrome
+	More Points	More Points
+	Move effect layer down	Move effect layer down
+	Move effect layer up	Move effect layer up
+	Move to	Move to
+	Name	Name
+	Name:	Name:
+	Nearest Neighbor	Nearest Neighbor
+	Nearest Neighbor (hard edges)	Nearest Neighbor (hard edges)
+	New Size	New Size
+	New document…	New document…
+	New effect layer	New effect layer
+	New selection	New selection
+	Next frame	Next frame
+	Next note	Next note
+	No Color	No Color
+	No Color Management	No Color Management
+	No Dither	No Dither
+	No author	No author
+	No character style	No character style
+	No document	No document
+	No matching commands	No matching commands
+	No presets for the current tool.	No presets for the current tool.
+	No presets of this type.	No presets of this type.
+	No properties	No properties
+	No tool presets.	No tool presets.
+	Noise Reduction	Noise Reduction
+	Normal	Normal
+	Not in Dictionary:	Not in Dictionary:
+	OK	OK
+	Offset	Offset
+	Only Web Colors	Only Web Colors
+	Opacity	Opacity
+	Opacity Jitter	Opacity Jitter
+	Opacity:	Opacity:
+	Open a document to define variables.	Open a document to define variables.
+	Open a document to select a colour range.	Open a document to select a colour range.
+	Open a document to use the timeline.	Open a document to use the timeline.
+	Optical	Optical
+	Optimized	Optimized
+	Option-click to define a source point to clone from	Option-click to define a source point to clone from
+	Original	Original
+	Output Channel:	Output Channel:
+	Output Levels:	Output Levels:
+	Output:	Output:
+	Outside	Outside
+	Overlay Color	Overlay Color
+	Overlay Opacity	Overlay Opacity
+	Overlay: Rule of Thirds	Overlay: Rule of Thirds
+	Override Pressure	Override Pressure
+	Override Rotation	Override Rotation
+	Override Tilt	Override Tilt
+	Override Tilt X	Override Tilt X
+	Override Tilt Y	Override Tilt Y
+	PRESET DETAILS	PRESET DETAILS
+	PSD	PSD
+	Paint Overlay	Paint Overlay
+	Panel locations are saved in the workspace. Keyboard shortcuts, menus and toolbar are optional.	Panel locations are saved in the workspace. Keyboard shortcuts, menus and toolbar are optional.
+	Paper	Paper
+	Path	Path
+	Pattern	Pattern
+	Pattern Size	Pattern Size
+	Pause	Pause
+	Percent	Percent
+	Perceptual	Perceptual
+	Perspective Warp is not active	Perspective Warp is not active
+	Perspective Warp: draw planes along the image's perspective, then switch to Warp	Perspective Warp: draw planes along the image's perspective, then switch to Warp
+	Photo Filter	Photo Filter
+	PhotoCraft	PhotoCraft
+	PhotoCraft Manages Colors	PhotoCraft Manages Colors
+	PhotoCraft — an open-source, native image editor written in Rust.	PhotoCraft — an open-source, native image editor written in Rust.
+	Pin Depth:	Pin Depth:
+	Pixel Length:	Pixel Length:
+	Pixels/Centimeter	Pixels/Centimeter
+	Pixels/Inch	Pixels/Inch
+	Pixels:	Pixels:
+	Play	Play
+	Play selection	Play selection
+	Portrait	Portrait
+	Position	Position
+	Position and Size	Position and Size
+	Posterize	Posterize
+	Preserve Details	Preserve Details
+	Preserve Luminosity	Preserve Luminosity
+	Preset	Preset
+	Preset Type	Preset Type
+	Preset:	Preset:
+	Presets:	Presets:
+	Press keys…	Press keys…
+	Pressure	Pressure
+	Pressure for Opacity	Pressure for Opacity
+	Pressure for Size	Pressure for Size
+	Prevent auto-nesting in and out of Artboards and Frames	Prevent auto-nesting in and out of Artboards and Frames
+	Preview	Preview
+	Previous frame	Previous frame
+	Previous note	Previous note
+	Print	Print
+	Printer	Printer
+	Printer Manages Colors	Printer Manages Colors
+	Printer Setup	Printer Setup
+	Printing Marks	Printing Marks
+	Progressive	Progressive
+	Promote	Promote
+	Protect Detail	Protect Detail
+	Protect Foreground Color	Protect Foreground Color
+	Protect Tones	Protect Tones
+	Proximity Match	Proximity Match
+	Pulled String Mode	Pulled String Mode
+	Puppet Warp is not active	Puppet Warp is not active
+	Purity	Purity
+	Quality	Quality
+	Quick Actions	Quick Actions
+	Quick Export As PNG	Quick Export As PNG
+	Radial Gradient	Radial Gradient
+	Radius	Radius
+	Radius:	Radius:
+	Range:	Range:
+	Rate	Rate
+	Recently Used	Recently Used
+	Reconstruct	Reconstruct
+	Record ● a sequence of edits, then play ▶ it on any document.	Record ● a sequence of edits, then play ▶ it on any document.
+	Red	Red
+	Redefine style by current selection	Redefine style by current selection
+	Refine	Refine
+	Reflected Gradient	Reflected Gradient
+	Registration Marks	Registration Marks
+	Regular	Regular
+	Relative	Relative
+	Relative Colorimetric	Relative Colorimetric
+	Remove	Remove
+	Remove All Pins	Remove All Pins
+	Remove Background	Remove Background
+	Remove Planes	Remove Planes
+	Remove stop	Remove stop
+	Remove variable	Remove variable
+	Rename	Rename
+	Rename Group…	Rename Group…
+	Rename Layer…	Rename Layer…
+	Rename Tool Preset…	Rename Tool Preset…
+	Rename…	Rename…
+	Resample	Resample
+	Reset All to Defaults	Reset All to Defaults
+	Import Shortcuts…	Import Shortcuts…
+	Load a keyboard shortcut set saved as .kys	Load a keyboard shortcut set saved as .kys
+	Imported {n} shortcuts from {file}. Click OK to keep them.	Imported {n} shortcuts from {file}. Click OK to keep them.
+	{n} commands are not in PhotoCraft.	{n} commands are not in PhotoCraft.
+	Keyboard shortcuts imported	Keyboard shortcuts imported
+	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.
+	Import keyboard shortcuts?	Import keyboard shortcuts?
+	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?
+	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.
+	Don't Import	Don't Import
+	The keyboard shortcut set was not imported: {error}	The keyboard shortcut set was not imported: {error}
+	Reset Section	Reset Section
+	Reset Transform	Reset Transform
+	Reset to defaults	Reset to defaults
+	Resolution	Resolution
+	Resolution:	Resolution:
+	Restore All	Restore All
+	Restore Defaults	Restore Defaults
+	Restrictive (Web)	Restrictive (Web)
+	Right align text	Right align text
+	Rigid	Rigid
+	Rotate:	Rotate:
+	Rotation	Rotation
+	Roughness	Roughness
+	Roundness	Roundness
+	Roundness Jitter	Roundness Jitter
+	Rulers & Grids	Rulers & Grids
+	Sample All Layers	Sample All Layers
+	Sample:	Sample:
+	Sampling: Background Swatch	Sampling: Background Swatch
+	Sampling: Continuous	Sampling: Continuous
+	Sampling: Once	Sampling: Once
+	Saturate	Saturate
+	Saturation	Saturation
+	Saturation Jitter	Saturation Jitter
+	Save HTML and Images	Save HTML and Images
+	Save as PDF	Save as PDF
+	Save selection as channel	Save selection as channel
+	Save…	Save…
+	Scale to Fit Media	Scale to Fit Media
+	Scatter	Scatter
+	Scratch disks	Scratch disks
+	Search	Search
+	Search commands	Search commands
+	Search commands, tools and panels…	Search commands, tools and panels…
+	Search fonts	Search fonts
+	Select All	Select All
+	Select Subject	Select Subject
+	Select a type layer or click into text to insert glyphs	Select a type layer or click into text to insert glyphs
+	Select text to apply a character style	Select text to apply a character style
+	Select:	Select:
+	Selections	Selections
+	Selective	Selective
+	Selective Color	Selective Color
+	Send the selected pin backward	Send the selected pin backward
+	Set additional smoothing options	Set additional smoothing options
+	Set background color	Set background color
+	Set foreground color	Set foreground color
+	Set painting symmetry options	Set painting symmetry options
+	Symmetry Off	Symmetry Off
+	Set shape fill type	Set shape fill type
+	Set shape stroke type	Set shape stroke type
+	Set the text color	Set the text color
+	Create warped text	Create warped text
+	Shadows	Shadows
+	Shape:	Shape:
+	Sharpening	Sharpening
+	Shift	Shift
+	Shortcut removed.	Shortcut removed.
+	Show All Menu Items	Show All Menu Items
+	Show Backdrop	Show Backdrop
+	Show Guides	Show Guides
+	Show Mask	Show Mask
+	Show Mesh	Show Mesh
+	Show Overlay	Show Overlay
+	Show Transform Controls	Show Transform Controls
+	Show or hide the Notes panel	Show or hide the Notes panel
+	Show:	Show:
+	Sides	Sides
+	Sides:	Sides:
+	Size	Size
+	Size Jitter	Size Jitter
+	Size:	Size:
+	Slice Options…	Slice Options…
+	Slices From Guides	Slices From Guides
+	Slices are locked (View › Lock Slices)	Slices are locked (View › Lock Slices)
+	Small Caps	Small Caps
+	Smoothing	Smoothing
+	Space After	Space After
+	Space Before	Space Before
+	Spacing	Spacing
+	Spell check complete.	Spell check complete.
+	Split:	Split:
+	Star ratio	Star ratio
+	Stop playing/recording	Stop playing/recording
+	Straighten	Straighten
+	Straighten Layer	Straighten Layer
+	Strength:	Strength:
+	Strikethrough	Strikethrough
+	Stroke	Stroke
+	Stroke Catch-up	Stroke Catch-up
+	Stroke:	Stroke:
+	Location:	Location:
+	Style	Style
+	Style Options	Style Options
+	Style Options…	Style Options…
+	Style: Normal	Style: Normal
+	Subtract from Sample	Subtract from Sample
+	Subtract from selection  ({key})	Subtract from selection  ({key})
+	Suggestions:	Suggestions:
+	Swap colours (X)	Swap colours (X)
+	Swaps height and width	Swaps height and width
+	Switch between free transform and warp modes	Switch between free transform and warp modes
+	Switch theme	Switch theme
+	Temperature	Temperature
+	Tetrahedral	Tetrahedral
+	Text Position:	Text Position:
+	Texture	Texture
+	Texture Each Tip	Texture Each Tip
+	Threshold	Threshold
+	Threshold Level	Threshold Level
+	Thumbnail size (smallest: list)	Thumbnail size (smallest: list)
+	Tilt X	Tilt X
+	Tilt Y	Tilt Y
+	Tint	Tint
+	Toggle count group visibility	Toggle count group visibility
+	Toggle text orientation	Toggle text orientation
+	Tolerance	Tolerance
+	Tolerance:	Tolerance:
+	Tone:	Tone:
+	Toolbar	Toolbar
+	Top	Top
+	Total:	Total:
+	Tracking	Tracking
+	Tracking (1/1000 em)	Tracking (1/1000 em)
+	Transparency	Transparency
+	Transparent	Transparent
+	Trilinear	Trilinear
+	Type Styles	Type Styles
+	Type:	Type:
+	Underline	Underline
+	Untitled	Untitled
+	Untitled-1	Untitled-1
+	Update layer comp (visibility, position and appearance)	Update layer comp (visibility, position and appearance)
+	Use Default	Use Default
+	Use Legacy	Use Legacy
+	Use Measurement Scale	Use Measurement Scale
+	Variables bind a layer's visibility, text or pixels to a named data slot.	Variables bind a layer's visibility, text or pixels to a named data slot.
+	Vertical scale	Vertical scale
+	Vibrance	Vibrance
+	View Options	View Options
+	Vignetting	Vignetting
+	Violet, Orange	Violet, Orange
+	Visibility	Visibility
+	Visible	Visible
+	Warp:	Warp:
+	Web Snap	Web Snap
+	Weight	Weight
+	Weight:	Weight:
+	White	White
+	White Balance: As Shot	White Balance: As Shot
+	Whites	Whites
+	Width	Width
+	Slant	Slant
+	Width:	Width:
+	Work Path	Work Path
+	Yellow	Yellow
+	Yellow  ·  Blue	Yellow  ·  Blue
+	Zoom	Zoom
+	Zoom in	Zoom in
+	Zoom out	Zoom out
+	command or shortcut	command or shortcut
+	current	current
+	image file path	image file path
+	modified	modified
+	name	name
+	new	new
+	{name} options	{name} options
+	↑↓ navigate   {key} run   esc close	↑↓ navigate   {key} run   esc close
+	Version {version}	Version {version}
+	New Document	New Document
+	New Document With Mask	New Document With Mask
+	New Layer With Mask	New Layer With Mask
+	Saved	Saved
+	Save Preset…	Save Preset…
+	Preset Name	Preset Name
+	No saved presets yet.	No saved presets yet.
+	Error	Error
+	Command	Command
+	Adjustment layers have nothing to transform	Adjustment layers have nothing to transform
+	Altitude	Altitude
+	Android 1080p	Android 1080p
+	Apple Watch 45mm	Apple Watch 45mm
+	Aqua	Aqua
+	Art & Illustration	Art & Illustration
+	ArtCraft	ArtCraft
+	Background Eraser Tool	Background Eraser Tool
+	Bevel & Emboss	Bevel & Emboss
+	Blend Mode	Blend Mode
+	Blues	Blues
+	Blur Tool	Blur Tool
+	Bold	Bold
+	Brush	Brush
+	Block	Block
+	Brush Pose	Brush Pose
+	Brush Tip Shape	Brush Tip Shape
+	Brush Tool	Brush Tool
+	Build-up	Build-up
+	Burn Tool	Burn Tool
+	Centimeters	Centimeters
+	Choke	Choke
+	Classic	Classic
+	Click to add text	Click to add text
+	Click to fill similar colours	Click to fill similar colours
+	Clone Stamp Tool	Clone Stamp Tool
+	Color Burn	Color Burn
+	Color Dodge	Color Dodge
+	Color Dynamics	Color Dynamics
+	Color Overlay	Color Overlay
+	Comic Book	Comic Book
+	Conform	Conform
+	Content-Aware Fill needs a selection on a pixel layer	Content-Aware Fill needs a selection on a pixel layer
+	Couldn't place {name}: {error}	Couldn't place {name}: {error}
+	Could not transform: the layer is empty	Could not transform: the layer is empty
+	Could not use Perspective Warp: the layer is empty	Could not use Perspective Warp: the layer is empty
+	Could not use Puppet Warp: no opaque pixels	Could not use Puppet Warp: no opaque pixels
+	Could not use Puppet Warp: the layer is empty	Could not use Puppet Warp: the layer is empty
+	Crop Tool	Crop Tool
+	Crosswise	Crosswise
+	Current Tool	Current Tool
+	Custom Shape Tool	Custom Shape Tool
+	Cyans	Cyans
+	Default PhotoCraft Size	Default PhotoCraft Size
+	Delete Workspace	Delete Workspace
+	Diamond	Diamond
+	Dimensions:	Dimensions:
+	Direction	Direction
+	Distance	Distance
+	Document Dimensions	Document Dimensions
+	Document Profile	Document Profile
+	Document Sizes	Document Sizes
+	Dodge Tool	Dodge Tool
+	Down	Down
+	Drag to draw a gradient	Drag to draw a gradient
+	Drag to move the active layer	Drag to move the active layer
+	Drag to pan  ·  hold Space with any tool	Drag to pan  ·  hold Space with any tool
+	Drop Shadow	Drop Shadow
+	Dual Brush	Dual Brush
+	Edge	Edge
+	Efficiency	Efficiency
+	Efficiency: 100%	Efficiency: 100%
+	Ellipse Tool	Ellipse Tool
+	Elliptical Marquee Tool	Elliptical Marquee Tool
+	Single Row Marquee Tool	Single Row Marquee Tool
+	Single Column Marquee Tool	Single Column Marquee Tool
+	Emboss	Emboss
+	Eraser	Eraser
+	Eraser Tool	Eraser Tool
+	ExtraBold	ExtraBold
+	ExtraLight	ExtraLight
+	Eyedropper Tool	Eyedropper Tool
+	Fade	Fade
+	Fill Opacity	Fill Opacity
+	Film & Video	Film & Video
+	From	From
+	General	General
+	GitHub	GitHub
+	Gradient Overlay	Gradient Overlay
+	Gradient Tool	Gradient Tool
+	Greens	Greens
+	Hand Tool	Hand Tool
+	Hard	Hard
+	Hard Mix	Hard Mix
+	Healing Brush Tool	Healing Brush Tool
+	Highlights from:	Highlights from:
+	History Brush Tool	History Brush Tool
+	Horizontal Type Tool	Horizontal Type Tool
+	Horizontal Type Mask Tool	Horizontal Type Mask Tool
+	Vertical Type Mask Tool	Vertical Type Mask Tool
+	Image Size:	Image Size:
+	Inches	Inches
+	Indexed	Indexed
+	Initial Direction	Initial Direction
+	Inner Bevel	Inner Bevel
+	Inner Glow	Inner Glow
+	Inner Shadow	Inner Shadow
+	Lab	Lab
+	Landscape, 10 x 8	Landscape, 10 x 8
+	Landscape, 6 x 4	Landscape, 6 x 4
+	Landscape, 7 x 5	Landscape, 7 x 5
+	Lasso	Lasso
+	Lasso Tool	Lasso Tool
+	Layer Count	Layer Count
+	Layer Knocks Out Drop Shadow	Layer Knocks Out Drop Shadow
+	Legal	Legal
+	Letter	Letter
+	Light	Light
+	Line Tool	Line Tool
+	Linear	Linear
+	Linear Burn	Linear Burn
+	Linear Height	Linear Height
+	Link with Layer	Link with Layer
+	Lorem Ipsum	Lorem Ipsum
+	Magentas	Magentas
+	Magic Eraser Tool	Magic Eraser Tool
+	Magic Wand Tool	Magic Wand Tool
+	Marquee	Marquee
+	Mean:	Mean:
+	Measurement Scale	Measurement Scale
+	Measurement Scale Marker	Measurement Scale Marker
+	Millimeters	Millimeters
+	Mobile	Mobile
+	Move Tool	Move Tool
+	Could not use the move tool because the layer is locked.	Could not use the move tool because the layer is locked.
+	Could not complete the Free Transform command because the layer is locked.	Could not complete the Free Transform command because the layer is locked.
+	Multiply	Multiply
+	My Brushes	My Brushes
+	Neutrals	Neutrals
+	New Workspace	New Workspace
+	Note Tool	Note Tool
+	Object Selection Tool	Object Selection Tool
+	Off	Off
+	Open	Open
+	Orange	Orange
+	Original Ratio	Original Ratio
+	Out Of Gamut	Out Of Gamut
+	Outer Bevel	Outer Bevel
+	Outer Glow	Outer Glow
+	Overlay	Overlay
+	Paint Bucket Tool	Paint Bucket Tool
+	Paints from the document's opening state	Paints from the document's opening state
+	Path Selection Tool	Path Selection Tool
+	Direct Selection Tool	Direct Selection Tool
+	Add Anchor Point Tool	Add Anchor Point Tool
+	Delete Anchor Point Tool	Delete Anchor Point Tool
+	Click a segment to add an anchor point · {alt}-click an anchor to delete it	Click a segment to add an anchor point · {alt}-click an anchor to delete it
+	Click an anchor point to delete it · {alt}-click a segment to add one	Click an anchor point to delete it · {alt}-click a segment to add one
+	Pattern Overlay	Pattern Overlay
+	Pen Pressure	Pen Pressure
+	Pen Tilt	Pen Tilt
+	Pen Tool	Pen Tool
+	Convert Point Tool	Convert Point Tool
+	Photo	Photo
+	PhotoCraft website	PhotoCraft website
+	Picas	Picas
+	Pillow Emboss	Pillow Emboss
+	Pixel Replacement	Pixel Replacement
+	Pixels	Pixels
+	Points	Points
+	Polygon Tool	Polygon Tool
+	Polygonal Lasso Tool	Polygonal Lasso Tool
+	Portrait, 4 x 6	Portrait, 4 x 6
+	Portrait, 5 x 7	Portrait, 5 x 7
+	PostScript (72 points/inch)	PostScript (72 points/inch)
+	Postcard	Postcard
+	Poster	Poster
+	Pro (Dark)	Pro (Dark)
+	Pro (Light)	Pro (Light)
+	Pro (Light Gray)	Pro (Light Gray)
+	Pro (Medium Gray)	Pro (Medium Gray)
+	Protect Texture	Protect Texture
+	Purple	Purple
+	Quick Mask	Quick Mask
+	Quick Selection Tool	Quick Selection Tool
+	Radial	Radial
+	Rasterize Layer	Rasterize Layer
+	Rasterize Layers	Rasterize Layers
+	Ratio	Ratio
+	Recent	Recent
+	Rectangle Tool	Rectangle Tool
+	Rectangular Marquee Tool	Rectangular Marquee Tool
+	Reds	Reds
+	Reflected	Reflected
+	Sample: foreground colour	Sample: foreground colour
+	Sampled Colors	Sampled Colors
+	Satin	Satin
+	Save Pixel Aspect Ratio	Save Pixel Aspect Ratio
+	Scattering	Scattering
+	Scratch Sizes	Scratch Sizes
+	Select Data Points	Select Data Points
+	Selection	Selection
+	SemiBold	SemiBold
+	Shadows up to:	Shadows up to:
+	Shape Dynamics	Shape Dynamics
+	Sharpen Tool	Sharpen Tool
+	Show Extras Options	Show Extras Options
+	Slice Select Tool	Slice Select Tool
+	Slice Tool	Slice Tool
+	Smart Filters	Smart Filters
+	Smudge Tool	Smudge Tool
+	Soft	Soft
+	Soften	Soften
+	Source	Source
+	Source: set	Source: set
+	Sponge Tool	Sponge Tool
+	Spot Healing Brush Tool	Spot Healing Brush Tool
+	Spread	Spread
+	Square, 12 x 12	Square, 12 x 12
+	Square, 5 x 5	Square, 5 x 5
+	Std Dev:	Std Dev:
+	Studio (Dark)	Studio (Dark)
+	Studio (Light)	Studio (Light)
+	Stylus Wheel	Stylus Wheel
+	Subtract	Subtract
+	Tabloid	Tabloid
+	Text Replacement	Text Replacement
+	Thin	Thin
+	Traditional (72.27 points/inch)	Traditional (72.27 points/inch)
+	Transfer	Transfer
+	Triangle Tool	Triangle Tool
+	Unsaved changes	Unsaved changes
+	Uses the foreground and background colours.	Uses the foreground and background colours.
+	Web	Web
+	Web Large	Web Large
+	Web Minimum	Web Minimum
+	Web Most Common	Web Most Common
+	WebP (lossless)	WebP (lossless)
+	Wet Edges	Wet Edges
+	Yellows	Yellows
+	Zoom Tool	Zoom Tool
+	{name} Properties	{name} Properties
+	Revert “{name}” to the last saved version? Your changes will be lost.	Revert “{name}” to the last saved version? Your changes will be lost.
+	Do you want to save the changes you made to “{name}” before quitting?	Do you want to save the changes you made to “{name}” before quitting?
+	Do you want to save the changes you made to “{name}” before closing?	Do you want to save the changes you made to “{name}” before closing?
+	Doc: {flat}/{layered}	Doc: {flat}/{layered}
+	Scratch: {size}	Scratch: {size}
+	Untagged {mode}	Untagged {mode}
+	Invalid {mode} profile	Invalid {mode} profile
+	Unnamed {mode} profile	Unnamed {mode} profile
+	{w} px x {h} px ({ppi} ppi)	{w} px x {h} px ({ppi} ppi)
+	{w} {unit} x {h} {unit} ({ppi} ppi)	{w} {unit} x {h} {unit} ({ppi} ppi)
+	Resolution: {dpi} pixels/inch	Resolution: {dpi} pixels/inch
+	Doc: {w} × {h} px	Doc: {w} × {h} px
+	Frame {current} / {total}	Frame {current} / {total}
+	Count: {n}	Count: {n}
+	BLANK DOCUMENT PRESETS ({n})	BLANK DOCUMENT PRESETS ({n})
+	Constraints ({n})	Constraints ({n})
+	Align {what}	Align {what}
+@plural	{n} Layer|{n} Layers	{n} Layers
+@plural	{n} layer|{n} layers	{n} layers
+@plural	Group · {n} layer|Group · {n} layers	Group · {n} layers
+	Additional plugins folder	Additional plugins folder
+	Adobe	Adobe
+	Adobe rgb	Adobe rgb
+	Allow agent control	Allow agent control
+	Allow scripts to connect	Allow scripts to connect
+	Always	Always
+	Always create smart objects when placing	Always create smart objects when placing
+	Animated zoom	Animated zoom
+	Apply auto tone	Apply auto tone
+	Ask	Ask
+	Ask before saving layered tiff	Ask before saving layered tiff
+	Auto collapse icon panels	Auto collapse icon panels
+	Auto show hidden panels	Auto show hidden panels
+	Auto show home screen	Auto show home screen
+	Autosave	Autosave
+	Autosave minutes	Autosave minutes
+	Beep when done	Beep when done
+	Bicubic automatic	Bicubic automatic
+	Bicubic sharper	Bicubic sharper
+	Bicubic smoother	Bicubic smoother
+	Bit depth	Bit depth
+	Brush preview color	Brush preview color
+	Cache levels	Cache levels
+	Cache tile size	Cache tile size
+	Camera Raw Defaults	Camera Raw Defaults
+	Canvas border	Canvas border
+	Show canvas dots	Show canvas dots
+	Clip thumbnails to layer bounds	Clip thumbnails to layer bounds
+	Clip Thumbnails to Layer Bounds	Clip Thumbnails to Layer Bounds
+	Canvas color	Canvas color
+	Canvas custom color	Canvas custom color
+	Color picker	Color picker
+	Color space	Color space
+	Column width	Column width
+	Concise	Concise
+	Control port	Control port
+	Convert to srgb	Convert to srgb
+	Cursors	Cursors
+	Custom dark	Custom dark
+	Custom light	Custom light
+	Dark	Dark
+	Dark gray	Dark gray
+	Dashed lines	Dashed lines
+	Destination	Destination
+	Detailed	Detailed
+	Disks	Disks
+	Display p3	Display p3
+	Double click layer mask launches select and mask	Double click layer mask launches select and mask
+	Drop shadow	Drop shadow
+	Dynamic color sliders	Dynamic color sliders
+	East asian	East asian
+	Effect cache mb	Effect cache mb
+	Enable flick panning	Enable flick panning
+	Enable floating document window docking	Enable floating document window docking
+	Enable narrow options bar	Enable narrow options bar
+	Enabled	Enabled
+	Enhanced Controls	Enhanced Controls
+	Export clipboard	Export clipboard
+	Extra large	Extra large
+	File Handling	File Handling
+	File path	File path
+	Fill new type layers with placeholder	Fill new type layers with placeholder
+	Font preview	Font preview
+	Full size tip	Full size tip
+	Gamut warning color	Gamut warning color
+	Gamut warning opacity	Gamut warning opacity
+	Enable Generator	Enable Generator
+	Gif	Gif
+	Glossy	Glossy
+	Grid color	Grid color
+	Grid colors	Grid colors
+	Grid size	Grid size
+	Grid style	Grid style
+	Grid unit	Grid unit
+	Gridline every	Gridline every
+	Guide color	Guide color
+	Guide style	Guide style
+	Guides, Grid & Slices	Guides, Grid & Slices
+	Gutter	Gutter
+	History Log	History Log
+	History states	History states
+	Ignore exif profile tag	Ignore exif profile tag
+	Image interpolation	Image interpolation
+	Image previews	Image previews
+	Integrations	Integrations
+	Interface	Interface
+	Jpeg quality	Jpeg quality
+	Jpg	Jpg
+	Language	Language
+	Large tabs	Large tabs
+	Legacy compositing	Legacy compositing
+	Light gray	Light gray
+	Line	Line
+	Lines	Lines
+	Lossless	Lossless
+	Lowercase extension	Lowercase extension
+	Maximize psd compatibility	Maximize psd compatibility
+	Medium gray	Medium gray
+	Memory usage mb	Memory usage mb
+	Low resolution previews	Low resolution previews
+	Missing glyph protection	Missing glyph protection
+	Modern	Modern
+	Nearest neighbor	Nearest neighbor
+	Never	Never
+	Normal tip	Normal tip
+	Open as smart object	Open as smart object
+	Open in camera raw	Open in camera raw
+	Open documents as tabs	Open documents as tabs
+	Overscroll	Overscroll
+	Performance	Performance
+	Png	Png
+	Point size	Point size
+	Precise	Precise
+	Preserve details	Preserve details
+	Print resolution	Print resolution
+	Pro	Pro
+	Pro light	Pro light
+	Pro light gray	Pro light gray
+	Pro medium	Pro medium
+	Pro photo	Pro photo
+	Quick export format	Quick export format
+	Quick export location	Quick export location
+	Recent file count	Recent file count
+	LUT folder	LUT folder
+	Recent files	Recent files
+	Recent fonts	Recent fonts
+	Recover on launch	Recover on launch
+	Remember workspace changes	Remember workspace changes
+	Resize image during place	Resize image during place
+	Rotate view with trackpad	Rotate view with trackpad
+	Same folder	Same folder
+	Save in background	Save in background
+	Scratch Disks	Scratch Disks
+	Screen	Screen
+	Screen resolution	Screen resolution
+	Scrubby slider acceleration	Scrubby slider acceleration
+	Sessions only	Sessions only
+	Sharpen for	Sharpen for
+	Show channels in color	Show channels in color
+	Show crosshair in brush tip	Show crosshair in brush tip
+	Show extension panels	Show extension panels
+	Show font names in english	Show font names in english
+	Show menu colors	Show menu colors
+	Show only crosshair while painting	Show only crosshair while painting
+	Show slice numbers	Show slice numbers
+	Show tooltips	Show tooltips
+	Enable animations	Enable animations
+	Show highlight on rollover	Show highlight on rollover
+	Show bounding box when dragging layer	Show bounding box when dragging layer
+	System title bar	System title bar
+	Show transformation values	Show transformation values
+	Slice color	Slice color
+	Smart guide color	Smart guide color
+	Smart quotes	Smart quotes
+	Snap vector tools and transforms to pixel grid	Snap vector tools and transforms to pixel grid
+	Srgb	Srgb
+	Standard	Standard
+	Studio	Studio
+	Studio light	Studio light
+	Adwaita	Adwaita
+	Adwaita dark	Adwaita dark
+	Subdivisions	Subdivisions
+	System	System
+	Text engine	Text engine
+	Text file	Text file
+	Tiny	Tiny
+	Touch gestures	Touch gestures
+	Transparency & Gamut	Transparency & Gamut
+	Type units	Type units
+	UI font size	UI font size
+	UI scale	UI scale
+	Units & Rulers	Units & Rulers
+	Use additional plugins folder	Use additional plugins folder
+	Use esc to commit	Use esc to commit
+	Use gpu	Use gpu
+	Use legacy free transform	Use legacy free transform
+	Use shift key for tool switch	Use shift key for tool switch
+	Vary round brush hardness on hud	Vary round brush hardness on hud
+	Webp	Webp
+	World ready	World ready
+	Zoom clicked point to center	Zoom clicked point to center
+	Zoom resizes windows	Zoom resizes windows
+	Zoom with scroll wheel	Zoom with scroll wheel
+	Zoom with trackpad pinch	Zoom with trackpad pinch
+	Pass Through	Pass Through
+	Dissolve	Dissolve
+	Darker Color	Darker Color
+	Linear Dodge (Add)	Linear Dodge (Add)
+	Lighter Color	Lighter Color
+	Soft Light	Soft Light
+	Hard Light	Hard Light
+	Vivid Light	Vivid Light
+	Linear Light	Linear Light
+	Pin Light	Pin Light
+	Exclusion	Exclusion
+	Divide	Divide
+	Luminosity	Luminosity
+@plural	{n} sample|{n} samples	{n} samples
+	{added}, {removed} subtracted	{added}, {removed} subtracted
+	Adjustment Preview	Adjustment Preview
+	Airbrush: keeps depositing paint while the pointer rests.	Airbrush: keeps depositing paint while the pointer rests.
+	Angle:	Angle:
+	Blend If	Blend If
+	Close Tab Group	Close Tab Group
+	Collapse	Collapse
+	Collapse All Groups	Collapse All Groups
+	Collapse Panel Group	Collapse Panel Group
+	Collapse group  ({key}-click: all groups)	Collapse group  ({key}-click: all groups)
+	Create new brush from the current settings	Create new brush from the current settings
+	Create new brush from these settings	Create new brush from these settings
+	Delete brush	Delete brush
+	Update the current brush with these settings	Update the current brush with these settings
+	Drag the arrow to set the angle, the dots to set the roundness	Drag the arrow to set the angle, the dots to set the roundness
+	Expand	Expand
+	Expand Panel Group	Expand Panel Group
+	Expand group  ({key}-click: all groups)	Expand group  ({key}-click: all groups)
+	Fade steps	Fade steps
+	Hide the layer's effects  ({key}-click: all layers)	Hide the layer's effects  ({key}-click: all layers)
+	Import Brushes… (.abr)	Import Brushes… (.abr)
+	Import Brushes… (.abr or image)	Import Brushes… (.abr or image)
+	Import Brush from Image…	Import Brush from Image…
+	Move Group Down	Move Group Down
+	Move Group Up	Move Group Up
+	Reset the brush to the defaults	Reset the brush to the defaults
+	Restore original size	Restore original size
+	Roundness:	Roundness:
+	Search Brushes	Search Brushes
+	Show the layer's effects  ({key}-click: all layers)	Show the layer's effects  ({key}-click: all layers)
+	Brush picker	Brush picker
+	Erase	Erase
+	Right click with painting tools	Right click with painting tools
+	System Info…	System Info…
+	System Info	System Info
+	More panels	More panels
+	More documents	More documents
+	These settings aren't available in PhotoCraft yet.	These settings aren't available in PhotoCraft yet.
+	Graphics	Graphics
+	Reset GPU Backend	Reset GPU Backend
+	Applies at next launch.	Applies at next launch.
+	Click to sample the foreground colour  ·  {key}-click for background	Click to sample the foreground colour  ·  {key}-click for background
+	{key}-click to set the source	{key}-click to set the source
+	{key} to subtract	{key} to subtract
+	Clone source {n} ({key}-click with Clone Stamp to set)	Clone source {n} ({key}-click with Clone Stamp to set)
+	Source: not set ({key}-click with Clone Stamp)	Source: not set ({key}-click with Clone Stamp)
+	Pixel Layer	Pixel Layer
+	Type Layer	Type Layer
+	Shape Layer	Shape Layer
+	Group Layer	Group Layer
+	Fill Layer	Fill Layer
+	Smart Object Layer	Smart Object Layer
+	Create Warped Text	Create Warped Text
+	Rasterize Smart Object	Rasterize Smart Object
+	Rasterize Fill Content	Rasterize Fill Content
+	Rasterize Layer Style	Rasterize Layer Style
+	Unlock: picking a preset replaces these settings	Unlock: picking a preset replaces these settings
+	Lock: keep these settings when picking another preset	Lock: keep these settings when picking another preset
+	Diameter:	Diameter:
+	Hardness:	Hardness:
+	No brush presets	No brush presets
+	Toggle the Brush Settings panel  (F5)	Toggle the Brush Settings panel  (F5)
+	Create new brush preset from the current settings	Create new brush preset from the current settings
+	Brush Settings…  (F5): every option of this brush	Brush Settings…  (F5): every option of this brush
+	Rename Brush…	Rename Brush…
+	Delete Brush	Delete Brush
+	New Brush Preset…	New Brush Preset…
+	Capture Brush Size in Preset	Capture Brush Size in Preset
+	Include Tool Settings	Include Tool Settings
+	Include Color	Include Color
+	Enter a name for the brush preset	Enter a name for the brush preset
+	A brush preset with this name already exists	A brush preset with this name already exists
+	Brush Preset Options	Brush Preset Options
+	Group name	Group name
+	Brush name	Brush name
+	Brush Name	Brush Name
+	Off: the speed of the pointer sets the spacing	Off: the speed of the pointer sets the spacing
+	Tilt Scale	Tilt Scale
+	Brush Projection	Brush Projection
+	Apply the pen's tilt and rotation to the tip shape	Apply the pen's tilt and rotation to the tip shape
+	Mixer Brush	Mixer Brush
+	Mixer Brush Tool	Mixer Brush Tool
+	Color Replacement Tool	Color Replacement Tool
+	Wet	Wet
+	Current Brush Load	Current Brush Load
+	Load Brush	Load Brush
+	Clean Brush	Clean Brush
+	Load the brush after each stroke	Load the brush after each stroke
+	Clean the brush after each stroke	Clean the brush after each stroke
+	Mix	Mix
+	Wetness Jitter	Wetness Jitter
+	Mix Jitter	Mix Jitter
+	Show the layer mask as an overlay	Show the layer mask as an overlay
+	Toggle visibility	Toggle visibility
+	Unlink the mask from the layer	Unlink the mask from the layer
+	Link the mask to the layer	Link the mask to the layer
+	Gradient	Gradient
+	Gradient Options	Gradient Options
+	Align with layer	Align with layer
+	Reset Alignment	Reset Alignment
+	Centre the gradient (offset 0, 0)	Centre the gradient (offset 0, 0)
+	Gradient Editor	Gradient Editor
+	Gradient picker	Gradient picker
+	Save As Preset	Save As Preset
+	The gradient the Gradient tool paints with	The gradient the Gradient tool paints with
+	Adds the current gradient to the Gradients panel	Adds the current gradient to the Gradients panel
+	Gradient stops	Gradient stops
+	Select a type layer to edit its character and paragraph settings.	Select a type layer to edit its character and paragraph settings.
+	Text color	Text color
+	Type Options	Type Options
+	Anti-aliasing method	Anti-aliasing method
+	Horizontal type	Horizontal type
+	Vertical type	Vertical type
+	Fill path with foreground color	Fill path with foreground color
+	Stroke path with brush	Stroke path with brush
+	Load path as a selection	Load path as a selection
+	Make work path from selection	Make work path from selection
+	Add vector mask	Add vector mask
+	Create new path	Create new path
+	Delete path	Delete path
+	Delete vector mask	Delete vector mask
+	CPU (no GPU acceleration)	CPU (no GPU acceleration)
+	DirectX 12	DirectX 12
+	GPU backend	GPU backend
+	Linux display server	Linux display server
+	X11	X11
+	Metal	Metal
+	OpenGL	OpenGL
+	Use tablet pressure	Use tablet pressure
+	Vulkan	Vulkan
+	No path to make a selection from: draw one with the Pen tool or select one in the Paths panel.	No path to make a selection from: draw one with the Pen tool or select one in the Paths panel.
+	Cancel opening	Cancel opening
+	Cancelled opening {name}	Cancelled opening {name}
+	Damaged Photoshop document	Damaged Photoshop document
+	The document “{name}” may be damaged.	The document “{name}” may be damaged.
+	Some layers, pixels or masks could not be read. Do you want to continue opening it?	Some layers, pixels or masks could not be read. Do you want to continue opening it?
+	If you continue, saving over the original may permanently discard unreadable data. Save a copy to keep the original.	If you continue, saving over the original may permanently discard unreadable data. Save a copy to keep the original.
+	Continue	Continue
+	The document “{name}” does not have an embedded {mode} profile.	The document “{name}” does not have an embedded {mode} profile.
+	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	The document “{name}” has an embedded color profile that does not match the current {mode} working space.
+	Working: {working}	Working: {working}
+	Developing {name}	Developing {name}
+	Cancelled {label}	Cancelled {label}
+	Esc to cancel	Esc to cancel
+	Opened {name}	Opened {name}
+	Opening {name}	Opening {name}
+	Saved {name}	Saved {name}
+	Saving {name}	Saving {name}
+	Saving {percent}	Saving {percent}
+	A save to {name} is still running; try again when it finishes	A save to {name} is still running; try again when it finishes
+	{label} is writing the file and can no longer be cancelled	{label} is writing the file and can no longer be cancelled
+	Opening {name}…	Opening {name}…
+	Opening…	Opening…
+	Reading…	Reading…
+	Working…	Working…
+	3 x 3	3 x 3
+	4 x 4	4 x 4
+	5 x 5	5 x 5
+	Grid:	Grid:
+	Rendering Mode	Rendering Mode
+	Automatic (recommended)	Automatic (recommended)
+	CPU / Compatibility	CPU / Compatibility
+	Automatic uses GPU acceleration when available and falls back to CPU rendering on errors.	Automatic uses GPU acceleration when available and falls back to CPU rendering on errors.
+	Switched to CPU rendering	Switched to CPU rendering
+	GPU acceleration could not continue. Your documents are unchanged.	GPU acceleration could not continue. Your documents are unchanged.
+	PhotoCraft is using the CPU image compositor. The window may still use your graphics adapter.	PhotoCraft is using the CPU image compositor. The window may still use your graphics adapter.
+	Retry GPU requires a restart. Save your work first.	Retry GPU requires a restart. Save your work first.
+	Retry GPU tries the graphics processor again now.	Retry GPU tries the graphics processor again now.
+	GPU acceleration resumed.	GPU acceleration resumed.
+	Keep Using CPU	Keep Using CPU
+	Retry GPU	Retry GPU
+	Advanced	Advanced
+	GPU Backend	GPU Backend
+	Details	Details
+	Rendering mode	Rendering mode
+	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)
+	Shadow Clipping Warning (U)	Shadow Clipping Warning (U)
+	Highlight Clipping Warning (O)	Highlight Clipping Warning (O)
+	Show Lab Color Readouts	Show Lab Color Readouts
+	Show Vectorscope	Show Vectorscope
+	Show Red at 3 o'clock	Show Red at 3 o'clock
+	Show Skin Tone Indicator	Show Skin Tone Indicator
+	Tone Histogram	Tone Histogram
+	Show Selected Region	Show Selected Region
+cameraRaw	Light	Light
+	Camera Raw Filter ({layer})	Camera Raw Filter ({layer})
+	Camera Raw ({name})	Camera Raw ({name})
+cameraRaw	Lights	Lights
+cameraRaw	Blending	Blending
+cameraRaw	Blacks	Blacks
+cameraRaw	Amount	Amount
+cameraRaw	Color	Color
+	Patch Tool	Patch Tool
+	Patch:	Patch:
+	Lasso around an area, then drag the selection	Lasso around an area, then drag the selection
+	Transform On Drop	Transform On Drop
+	Scale or rotate the moved area, then press {key}	Scale or rotate the moved area, then press {key}
+	Now drag the selection onto another area	Now drag the selection onto another area
+	Edit Type	Edit Type
+	New Style…	New Style…
+	Style {name} saved	Style {name} saved
+	Create new style (from the selected type)	Create new style (from the selected type)
+	Create new style from the selected layer	Create new style from the selected layer
+	Make Default	Make Default
+	Reset to Default	Reset to Default
+	Vertical Type Tool	Vertical Type Tool
+	Full-resolution preview unavailable	Full-resolution preview unavailable
+	No patterns	No patterns
+	Enable {name}	Enable {name}
+	Hold Alt while drawing for straight segments	Hold Alt while drawing for straight segments
+	Drag or click polygon points · hold Alt during lasso for straight segments · {add} add · {sub} before drawing subtracts	Drag or click polygon points · hold Alt during lasso for straight segments · {add} add · {sub} before drawing subtracts
+	Move	Move
+	Extend	Extend
+	Structure:	Structure:
+	Content-Aware Move Tool	Content-Aware Move Tool
+	TIFF Options	TIFF Options
+	Targa Options	Targa Options
+	JPEG Options	JPEG Options
+	Image Options	Image Options
+	Format Options	Format Options
+	Baseline ("Standard")	Baseline ("Standard")
+	Baseline Optimized	Baseline Optimized
+	24 bits/pixel	24 bits/pixel
+	32 bits/pixel	32 bits/pixel
+	Including layers will increase file size.	Including layers will increase file size.
+	Discard Layers and Save a Copy	Discard Layers and Save a Copy
+	Don't show again	Don't show again
+	Save failed: {error}	Save failed: {error}
+	Save cancelled	Save cancelled
+	Magnetic Lasso Tool	Magnetic Lasso Tool
+	Frequency	Frequency
+	Use tablet pressure to change pen width	Use tablet pressure to change pen width
+	About	About
+	Contributors	Contributors
+	Models	Models
+	Sort	Sort
+	Username	Username
+	Display name	Display name
+	Real name	Real name
+	Reverse the order	Reverse the order
+	Grab bag	Grab bag
+	Table	Table
+	Name (A–Z)	Name (A–Z)
+	Merged PRs	Merged PRs
+	Commits	Commits
+	Lines added	Lines added
+	Lines deleted	Lines deleted
+	Line delta	Line delta
+	Binary assets added	Binary assets added
+	Binary assets removed	Binary assets removed
+	First commit	First commit
+	First	First
+	Last commit	Last commit
+	Last	Last
+	Contributors: {contributors} · Commits: {commits}	Contributors: {contributors} · Commits: {commits}
+	No contributor data was built into this copy.	No contributor data was built into this copy.
+	No model credits were built into this copy.	No model credits were built into this copy.
+	Company	Company
+	Model	Model
+	Version	Version
+	% of all commits	% of all commits
+	Lines +/−	Lines +/−
+	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}
+	Create new swatch	Create new swatch
+	New Swatch…	New Swatch…
+	New Swatch Group…	New Swatch Group…
+	Import Swatches…	Import Swatches…
+	Replace Swatches…	Replace Swatches…
+	Export Swatches…	Export Swatches…
+	Export Swatches for Exchange…	Export Swatches for Exchange…
+	Reset Swatches	Reset Swatches
+	Add to Swatches	Add to Swatches
+	Blend If:	Blend If:
+	Channels:	Channels:
+	Knockout	Knockout
+	Apply At Canvas Bounds	Apply At Canvas Bounds
+	Color Picker (Text Color)	Color Picker (Text Color)
+	Color Picker ({name})	Color Picker ({name})
+	Color Picker (Fill Color)	Color Picker (Fill Color)
+	Fill color	Fill color
+	Color Picker (Stroke Color)	Color Picker (Stroke Color)
+	Stroke color	Stroke color
+	Pick screen color	Pick screen color
+	Sample a pixel anywhere on the screen	Sample a pixel anywhere on the screen
+	Click to pick · Esc to cancel	Click to pick · Esc to cancel
+	Pick a screen pixel or press Esc to cancel	Pick a screen pixel or press Esc to cancel
+	Scroll to zoom	Scroll to zoom
+	Show/Hide All Panels	Show/Hide All Panels
+	Show/Hide Panels	Show/Hide Panels
+	Could not open	Could not open
+	{path}: the path is not valid Unicode; rename the file and open it again.	{path}: the path is not valid Unicode; rename the file and open it again.
+	Contents:	Contents:
+	Custom Pattern:	Custom Pattern:
+	Foreground Color	Foreground Color
+	Color…	Color…
+	50% Gray	50% Gray
+	Color Adaptation	Color Adaptation
+	{size} (was {old})	{size} (was {old})
+	Cone	Cone
+	Cone (Inverted)	Cone (Inverted)
+	Domed	Domed
+	Domed (Inverted)	Domed (Inverted)
+	Diagonal (Descending)	Diagonal (Descending)
+	Contour Editor	Contour Editor
+	Anti-aliased	Anti-aliased
+	Corner	Corner
+	Gloss Contour	Gloss Contour
+	Contour	Contour
+	Cone - Inverted	Cone - Inverted
+	Cove - Deep	Cove - Deep
+	Cove - Shallow	Cove - Shallow
+	Half Round	Half Round
+	Ring - Double	Ring - Double
+	Rolling Slope - Descending	Rolling Slope - Descending
+	Rounded Steps	Rounded Steps
+	Sawtooth 1	Sawtooth 1
+	Red Eye Tool	Red Eye Tool
+	Red Eye	Red Eye
+	Pupil Size	Pupil Size
+	Darken Amount	Darken Amount
+	Click a red pupil to neutralize it	Click a red pupil to neutralize it
+	open source	open source
+	…and {n} more	…and {n} more
+	Eyedroppers:	Eyedroppers:
+	Set Black Point	Set Black Point
+	Set Neutral Gray Point	Set Neutral Gray Point
+	Set White Point	Set White Point
+	Unavailable in this color mode	Unavailable in this color mode
+	Selection Preview:	Selection Preview:
+	Black Matte	Black Matte
+	White Matte	White Matte
+	Seafoam	Seafoam
+	Indigo	Indigo
+	Fuchsia	Fuchsia
+	Violet	Violet
+	Reset	Reset
+	Large document: redrawing on the CPU	Large document: redrawing on the CPU
+	Redrawing	Redrawing
+	This redraw took {seconds} s on the CPU.	This redraw took {seconds} s on the CPU.
+	Edits that change the whole document, such as a layer's blend mode, opacity or visibility, redraw all of it.	Edits that change the whole document, such as a layer's blend mode, opacity or visibility, redraw all of it.
+	The GPU compositor wasn't used: {reason}	The GPU compositor wasn't used: {reason}
+fontWeight	Thin	Thin
+fontWeight	ExtraLight	ExtraLight
+fontWeight	Light	Light
+fontWeight	Regular	Regular
+fontWeight	Medium	Medium
+fontWeight	SemiBold	SemiBold
+fontWeight	Bold	Bold
+fontWeight	ExtraBold	ExtraBold
+fontWeight	Black	Black
+fontWeight	Italic	Italic
+	Pattern Stamp Tool	Pattern Stamp Tool
+	Pattern Stamp	Pattern Stamp
+	Impressionist	Impressionist
+	Rotate View	Rotate View
+	Rotate View Tool	Rotate View Tool
+	Reset View	Reset View
+	Drag around the centre to rotate the view  ·  Shift constrains to 15°	Drag around the centre to rotate the view  ·  Shift constrains to 15°
+	Dual Axis	Dual Axis
+	Diagonal	Diagonal
+	Transform Symmetry	Transform Symmetry
+	Point Sample	Point Sample
+	3 by 3 Average	3 by 3 Average
+	5 by 5 Average	5 by 5 Average
+	11 by 11 Average	11 by 11 Average
+	31 by 31 Average	31 by 31 Average
+	51 by 51 Average	51 by 51 Average
+	101 by 101 Average	101 by 101 Average
+	Sample Size:	Sample Size:
+	All Layers No Adjustments	All Layers No Adjustments
+	Current & Below No Adjustments	Current & Below No Adjustments
+	Show Sampling Ring	Show Sampling Ring
+	Out of gamut for printing: click for the nearest printable colour	Out of gamut for printing: click for the nearest printable colour
+	Not a web colour: click for the nearest web colour	Not a web colour: click for the nearest web colour
+	Accented Edges	Accented Edges
+	Adjust Interval For Loops	Adjust Interval For Loops
+	Adjustment Properties	Adjustment Properties
+	Alpha	Alpha
+	Ambience	Ambience
+	Ambient	Ambient
+	Amplitude Max	Amplitude Max
+	Amplitude Min	Amplitude Min
+	Angled Strokes	Angled Strokes
+	Anisotropic	Anisotropic
+	Around Center	Around Center
+	Arrangement	Arrangement
+	Artistic	Artistic
+	Background Level	Background Level
+	Bamboo	Bamboo
+	Bas Relief	Bas Relief
+	Base Tree Type	Base Tree Type
+	Berries	Berries
+	Best	Best
+	Black Clip	Black Clip
+	Black Intensity	Black Intensity
+	Blade Curvature	Blade Curvature
+	Blast	Blast
+	Blocks	Blocks
+	Blur Angle	Blur Angle
+	Border Thickness	Border Thickness
+	Branches Color	Branches Color
+	Branches Height	Branches Height
+	Branches Thickness	Branches Thickness
+	Brick	Brick
+	Bristle Detail	Bristle Detail
+	Brush Detail	Brush Detail
+	Brush Size	Brush Size
+	Brush Stroke	Brush Stroke
+	Brush Strokes	Brush Strokes
+	Brush Type	Brush Type
+	Burlap	Burlap
+	Candle Light	Candle Light
+	Cell Size	Cell Size
+	Center X	Center X
+	Center Y	Center Y
+	Chalk & Charcoal	Chalk & Charcoal
+	Chalk Area	Chalk Area
+	Channel1	Channel1
+	Channel2	Channel2
+	Channel3	Channel3
+	Channel4	Channel4
+	Charcoal	Charcoal
+	Charcoal Area	Charcoal Area
+	Charcoal Thickness	Charcoal Thickness
+	Chrome	Chrome
+	Circle	Circle
+	Cleanliness	Cleanliness
+	Clear Amount	Clear Amount
+	Clumped	Clumped
+	Coarse Dots	Coarse Dots
+	Colored Pencil	Colored Pencil
+	Contrasty	Contrasty
+	Conté Crayon	Conté Crayon
+	Crack Brightness	Crack Brightness
+	Crack Depth	Crack Depth
+	Crack Spacing	Crack Spacing
+	Craquelure	Craquelure
+	Create By	Create By
+	Cross	Cross
+	Crosshatch	Crosshatch
+	Custom Branch Color	Custom Branch Color
+	Cutout	Cutout
+	Daisies	Daisies
+	Dark Intensity	Dark Intensity
+	Dark Rough	Dark Rough
+	Dark Strokes	Dark Strokes
+	Darken Only	Darken Only
+	Darkness	Darkness
+	Default Foreground and Background Colors	Default Foreground and Background Colors
+	Default Leaves	Default Leaves
+	Definition	Definition
+	Depth Map	Depth Map
+	Depth Mode	Depth Mode
+	Diffuse Glow	Diffuse Glow
+	Direction Balance	Direction Balance
+	Distortion	Distortion
+	Distribution	Distribution
+	Dot	Dot
+	Double Line	Double Line
+	Draft	Draft
+	Dry Brush	Dry Brush
+	Duplication	Duplication
+	Edge Brightness	Edge Brightness
+	Edge Fidelity	Edge Fidelity
+	Edge Intensity	Edge Intensity
+	Edge Only	Edge Only
+	Edge Simplicity	Edge Simplicity
+	Edge Thickness	Edge Thickness
+	Edge Width	Edge Width
+	Elevation	Elevation
+	Eliminate	Eliminate
+	End X	End X
+	End Y	End Y
+	Enlarged	Enlarged
+	Even Fields	Even Fields
+	Fiber Length	Fiber Length
+	Film Grain	Film Grain
+	Fine	Fine
+	Fine Dots	Fine Dots
+	Flame Bottom Alignment	Flame Bottom Alignment
+	Flame Lines	Flame Lines
+	Flame Shape	Flame Shape
+	Flame Style	Flame Style
+	Flame Type	Flame Type
+	Flat	Flat
+	Flat Shading	Flat Shading
+	Flower Color	Flower Color
+	Focal Distance	Focal Distance
+	Focus	Focus
+	Foreground Level	Foreground Level
+	Frame	Frame
+	Fresco	Fresco
+	From Left	From Left
+	From Right	From Right
+	Frosted	Frosted
+	Fuzziness	Fuzziness
+	Gamma	Gamma
+	Gaussian	Gaussian
+	Generators	Generators
+	Glass	Glass
+	Gloss	Gloss
+	Glow Amount	Glow Amount
+	Glow Brightness	Glow Brightness
+	Glow Size	Glow Size
+	Glowing Edges	Glowing Edges
+	Good	Good
+	Grain Type	Grain Type
+	Graininess	Graininess
+	Grainy Dots	Grainy Dots
+	Graphic Pen	Graphic Pen
+	Grout Width	Grout Width
+	Halftone Pattern	Halftone Pattern
+	Hearts	Hearts
+	Heptagon	Heptagon
+	Hexagon	Hexagon
+	High	High
+	Highlight	Highlight
+	Highlight Amount	Highlight Amount
+	Highlight Area	Highlight Area
+	Highlight Radius	Highlight Radius
+	Highlight Strength	Highlight Strength
+	Highlight Tone	Highlight Tone
+	Horizontal Only	Horizontal Only
+	Hotspot	Hotspot
+	Hsb	Hsb
+	Hsl	Hsl
+	Image Balance	Image Balance
+	Infinite	Infinite
+	Ink Outlines	Ink Outlines
+	Input Mode	Input Mode
+	Intensity	Intensity
+	Interpolation	Interpolation
+	Interval	Interval
+	Ivy	Ivy
+	Jag	Jag
+	Kernel	Kernel
+	Layer Properties	Layer Properties
+	Leaf Color	Leaf Color
+	Leaves Amount	Leaves Amount
+	Leaves Color	Leaves Color
+	Leaves Size	Leaves Size
+	Left Diagonal	Left Diagonal
+	Length	Length
+	Lens	Lens
+	Level Based	Level Based
+	Light Dark Balance	Light Dark Balance
+	Light Direction	Light Direction
+	Light Intensity	Light Intensity
+	Light Rough	Light Rough
+	Light Type	Light Type
+	Light X	Light X
+	Light Y	Light Y
+	Light Z	Light Z
+	Lighten Grout	Lighten Grout
+	Lighten Only	Lighten Only
+	Lighting	Lighting
+	List	List
+	Long Lines	Long Lines
+	Long Strokes	Long Strokes
+	Low	Low
+	Lower	Lower
+	Map Document	Map Document
+	Map Path	Map Path
+	Margin	Margin
+	Mask Incomplete Blocks	Mask Incomplete Blocks
+	Max Offset	Max Offset
+	Max Radius	Max Radius
+	Medium Dots	Medium Dots
+	Medium Lines	Medium Lines
+	Medium Strokes	Medium Strokes
+	Metallic	Metallic
+	Method	Method
+	Midtone	Midtone
+	Monochromatic	Monochromatic
+	Mosaic Tiles	Mosaic Tiles
+	Move Layer	Move Layer
+	Movie Prime	Movie Prime
+	Multiple Flames Along Path	Multiple Flames Along Path
+	Multiple Flames One Direction	Multiple Flames One Direction
+	Multiple Flames Path Directions	Multiple Flames Path Directions
+	Multiple Flames Various Length	Multiple Flames Various Length
+	Neon Glow	Neon Glow
+	Neutralize	Neutralize
+	New Layer	New Layer
+	Note Paper	Note Paper
+	Number Of Levels	Number Of Levels
+	Ocean Ripple	Ocean Ripple
+	Octagon	Octagon
+	Odd Fields	Odd Fields
+	One Flame Along Path	One Flame Along Path
+	Out From Center	Out From Center
+	Oval	Oval
+	Overlay Edge	Overlay Edge
+	Paint Daubs	Paint Daubs
+	Palette Knife	Palette Knife
+	Paper Brightness	Paper Brightness
+	Parallel	Parallel
+	Patchwork	Patchwork
+	Pattern Type	Pattern Type
+	Pencil Width	Pencil Width
+	Pentagon	Pentagon
+	Photocopy	Photocopy
+	Plaster	Plaster
+	Plastic Wrap	Plastic Wrap
+	Point	Point
+	Pointed	Pointed
+	Polar To Rectangular	Polar To Rectangular
+	Pond Ripples	Pond Ripples
+	Poster Edges	Poster Edges
+	Posterization	Posterization
+	Preserve	Preserve
+	Prime105	Prime105
+	Prime35	Prime35
+	Pyramids	Pyramids
+	Radius X	Radius X
+	Radius Y	Radius Y
+	Random	Random
+	Randomize Length	Randomize Length
+	Randomize Shapes	Randomize Shapes
+	Rectangular Selection	Rectangular Selection
+	Rectangular To Polar	Rectangular To Polar
+	Reduce Color Noise	Reduce Color Noise
+	Reduce Noise	Reduce Noise
+	Relief	Relief
+	Remove Jpeg Artifact	Remove Jpeg Artifact
+	Remove Tool	Remove Tool
+	Reorder Layer	Reorder Layer
+	Repeat	Repeat
+	Reticulation	Reticulation
+	Rgb	Rgb
+	Ridges	Ridges
+	Right Diagonal	Right Diagonal
+	Ring	Ring
+	Ripple Magnitude	Ripple Magnitude
+	Ripple Size	Ripple Size
+	Rope	Rope
+	Roses	Roses
+	Rough Pastels	Rough Pastels
+	Row Order	Row Order
+	Sandstone	Sandstone
+	Scaling	Scaling
+	Scallops	Scallops
+	Search menus	Search menus
+	Seed	Seed
+	Select Layer	Select Layer
+	Set Colors	Set Colors
+	Settings	Settings
+	Shadow	Shadow
+	Shadow Amount	Shadow Amount
+	Shadow Intensity	Shadow Intensity
+	Shadow Radius	Shadow Radius
+	Shadow Tone	Shadow Tone
+	Sharpen Details	Sharpen Details
+	Sharpness	Sharpness
+	Shine	Shine
+	Short Lines	Short Lines
+	Short Strokes	Short Strokes
+	Simple	Simple
+	Sine	Sine
+	Sketch	Sketch
+	Smoothness	Smoothness
+	Smudge Stick	Smudge Stick
+	Snowflakes	Snowflakes
+	Softness	Softness
+	Solid Front Faces	Solid Front Faces
+	Sparkle	Sparkle
+	Spatter	Spatter
+	Speckle	Speckle
+	Speed	Speed
+	Spin	Spin
+	Sponge	Sponge
+	Spot	Spot
+	Spray Radius	Spray Radius
+	Sprayed Strokes	Sprayed Strokes
+	Sprinkles	Sprinkles
+	Square Size	Square Size
+	Squareness	Squareness
+	Stagger	Stagger
+	Stained Glass	Stained Glass
+	Stamp	Stamp
+	Star	Star
+	Stars	Stars
+	Start X	Start X
+	Start Y	Start Y
+	Stippled	Stippled
+	Strength	Strength
+	Stretch	Stretch
+	Stroke Detail	Stroke Detail
+	Stroke Direction	Stroke Direction
+	Stroke Length	Stroke Length
+	Stroke Pressure	Stroke Pressure
+	Stroke Size	Stroke Size
+	Stroke Width	Stroke Width
+	Stylization	Stylization
+	Sumi-e	Sumi-e
+	Switch Foreground and Background Colors	Switch Foreground and Background Colors
+	Taper	Taper
+	Target	Target
+	Target X	Target X
+	Target Y	Target Y
+	Texture Coverage	Texture Coverage
+	Texturizer	Texturizer
+	Thickness	Thickness
+	Tile Size	Tile Size
+	Tiny Lens	Tiny Lens
+	To Center	To Center
+	Torn Edges	Torn Edges
+	Transition	Transition
+	Triangle	Triangle
+	Turbulent	Turbulent
+	Unaltered	Unaltered
+	Undefined Areas	Undefined Areas
+	Underpainting	Underpainting
+	Uniform	Uniform
+	Upper	Upper
+	Use Custom Color	Use Custom Color
+	Use Selection In Source	Use Selection In Source
+	Use Selection In Target	Use Selection In Target
+	Vertical Only	Vertical Only
+	Vine Color	Vine Color
+	Vine With Flowers	Vine With Flowers
+	Vine With Leaves	Vine With Leaves
+	Violent	Violent
+	Warmth	Warmth
+	Water Paper	Water Paper
+	Watercolor	Watercolor
+	Wavelength Max	Wavelength Max
+	Wavelength Min	Wavelength Min
+	Waves	Waves
+	White Clip	White Clip
+	White Intensity	White Intensity
+	White Is High	White Is High
+	Wide Blurry	Wide Blurry
+	Wide Sharp	Wide Sharp
+	Wind	Wind
+	Wrap	Wrap
+	Zigzag	Zigzag
+	32-bit Preview Options	32-bit Preview Options
+	Adaptive Wide Angle	Adaptive Wide Angle
+	Add Noise	Add Noise
+	Adjustment	Adjustment
+	Advanced Blending	Advanced Blending
+	Apply Layer Comp	Apply Layer Comp
+	Arc	Arc
+	Arch	Arch
+	Area	Area
+	Artboard from Group	Artboard from Group
+	Artboard from Layers	Artboard from Layers
+	Artist	Artist
+	Assign Profile	Assign Profile
+	Auto-Align Layers	Auto-Align Layers
+	Auto-Blend Layers	Auto-Blend Layers
+	Bold Italic	Bold Italic
+	Box Blur	Box Blur
+	Bulge	Bulge
+	Burn	Burn
+	Camera Raw Filter	Camera Raw Filter
+	Canvas Size	Canvas Size
+	Circularity	Circularity
+	Clipping Path	Clipping Path
+	Clone Stamp	Clone Stamp
+	Color Decontaminate	Color Decontaminate
+	Color Halftone	Color Halftone
+	Color Range	Color Range
+	Color Replacement	Color Replacement
+	Color Table	Color Table
+	Content-Aware Fill	Content-Aware Fill
+	Content-Aware Move	Content-Aware Move
+	Convert to Linked	Convert to Linked
+	Convert to Profile	Convert to Profile
+	Crystallize	Crystallize
+	Date and Time	Date and Time
+	De-Interlace	De-Interlace
+	Deep Blue	Deep Blue
+	Deep Emerald	Deep Emerald
+	Deep Red	Deep Red
+	Deep Yellow	Deep Yellow
+	Defringe	Defringe
+	Delete Path	Delete Path
+	Diffuse	Diffuse
+	Displace	Displace
+	Dodge	Dodge
+	Duplicate Layer	Duplicate Layer
+	Duplicate Layer Comp	Duplicate Layer Comp
+	Duplicate Layers	Duplicate Layers
+	Duplicate Path	Duplicate Path
+	Rename Path…	Rename Path…
+	Dust & Scratches	Dust & Scratches
+	EXIF	EXIF
+	Export As	Export As
+	Export/Import Presets	Export/Import Presets
+	Extrude	Extrude
+	F	F
+	Fibers	Fibers
+	Field Blur	Field Blur
+	File Info	File Info
+	Fill Path	Fill Path
+	Filter Gallery	Filter Gallery
+	Fish	Fish
+	Flag	Flag
+	Focus Area	Focus Area
+	Gaussian Blur	Gaussian Blur
+	Global Light	Global Light
+	Gray Value (Maximum)	Gray Value (Maximum)
+	Gray Value (Mean)	Gray Value (Mean)
+	Gray Value (Median)	Gray Value (Median)
+	Gray Value (Minimum)	Gray Value (Minimum)
+	H	H
+	HDR Toning	HDR Toning
+	Hide	Hide
+	High Pass	High Pass
+	History Brush	History Brush
+	Import Brushes	Import Brushes
+	Inflate	Inflate
+	Integrated Density	Integrated Density
+	Interpret Footage	Interpret Footage
+	Iris Blur	Iris Blur
+	Justification	Justification
+	Label	Label
+	Layer Comp	Layer Comp
+	Layer From Background	Layer From Background
+	Lens Blur	Lens Blur
+	Lens Correction	Lens Correction
+	Lens Flare	Lens Flare
+	Lighting Effects	Lighting Effects
+	Liquify	Liquify
+	Lock Layers	Lock Layers
+	Magnetic Lasso	Magnetic Lasso
+	Make	Make
+	Make Selection	Make Selection
+	Make Work Path	Make Work Path
+	Match Color	Match Color
+	Mezzotint	Mezzotint
+	Mosaic	Mosaic
+	Motion Blur	Motion Blur
+	New Group	New Group
+	New Guide	New Guide
+	New Guide Layout	New Guide Layout
+	New Layer Comp	New Layer Comp
+	New Layer…	New Layer…
+	New Video Layer from File	New Video Layer from File
+	Oil Paint	Oil Paint
+	Package	Package
+	Patch	Patch
+	Path Blur	Path Blur
+	Pencil	Pencil
+	Pencil Tool	Pencil Tool
+	Perimeter	Perimeter
+	Photomerge	Photomerge
+	Pinch	Pinch
+	Place Embedded	Place Embedded
+	Place Linked	Place Linked
+	Place Scale Marker	Place Scale Marker
+	Pointillize	Pointillize
+	Polar Coordinates	Polar Coordinates
+	Preserve Transparency	Preserve Transparency
+	Preset Manager	Preset Manager
+	ProPhoto	ProPhoto
+	Punctuation	Punctuation
+	Quick Selection	Quick Selection
+	RGB	RGB
+	Radial Blur	Radial Blur
+	Reading	Reading
+	Recovery	Recovery
+	Rectangle	Rectangle
+	Relink to File	Relink to File
+	Rename Brush	Rename Brush
+	Rename Layer Comp	Rename Layer Comp
+	Replace Color	Replace Color
+	Replace Contents	Replace Contents
+	Replace Footage	Replace Footage
+	Ripple	Ripple
+	Rise	Rise
+	Ruler	Ruler
+	Save for Web (Legacy)	Save for Web (Legacy)
+	Scale Effects	Scale Effects
+	Scale Factor	Scale Factor
+	Scale Units	Scale Units
+	Script Events Manager	Script Events Manager
+	Select and Mask	Select and Mask
+	Sepia	Sepia
+	Set Measurement Scale	Set Measurement Scale
+	Shadows/Highlights	Shadows/Highlights
+	Shape Blur	Shape Blur
+	Shear	Shear
+	Shell Lower	Shell Lower
+	Shell Upper	Shell Upper
+	Slice Options	Slice Options
+	Smart Blur	Smart Blur
+	Smart Sharpen	Smart Sharpen
+	Software	Software
+	Spherize	Spherize
+	Spin Blur	Spin Blur
+	Squeeze	Squeeze
+	Stroke Path	Stroke Path
+	Surface Blur	Surface Blur
+	Symbols	Symbols
+	Tiles	Tiles
+	Tilt-Shift	Tilt-Shift
+	Trace Contour	Trace Contour
+	Trap	Trap
+	Tree	Tree
+	Trim	Trim
+	Twirl	Twirl
+	Twist	Twist
+	Underwater	Underwater
+	Unknown	Unknown
+	Unsharp Mask	Unsharp Mask
+	Update Layer Comp	Update Layer Comp
+	Vanishing Point	Vanishing Point
+	Video Frames to Layers	Video Frames to Layers
+	W	W
+	Warp Text	Warp Text
+	Wave	Wave
+	X	X
+	Y	Y
+	ZigZag	ZigZag
+	sRGB IEC61966-2.1	sRGB IEC61966-2.1
+	shortcut	shortcut
+	Add to	Add to
+	Alternative	Alternative
+	Apply Data Set	Apply Data Set
+	Apply Image	Apply Image
+	Arbitrary	Arbitrary
+	Artboards to Files	Artboards to Files
+	At	At
+	Author	Author
+	Auto Erase	Auto Erase
+	Auto Scale	Auto Scale
+	Auto-Hide	Auto-Hide
+	Auto-Leading	Auto-Leading
+	Auto-leading %	Auto-leading %
+	Baseline Shift	Baseline Shift
+	Batch	Batch
+	Bleach Bypass	Bleach Bypass
+	Blend	Blend
+	Blue Yellow	Blue Yellow
+	Border	Border
+	Browse	Browse
+	Calculations	Calculations
+	Camera Raw	Camera Raw
+	Caption	Caption
+	Category	Category
+	Channel	Channel
+	Choose…	Choose…
+	Clone	Clone
+	Color Lookup Tables	Color Lookup Tables
+	Color Settings	Color Settings
+	Columns	Columns
+	Compose	Compose
+	Conditional Mode Change	Conditional Mode Change
+	Constraints	Constraints
+	Contract	Contract
+	Cool	Cool
+	Cooling L B B	Cooling L B B
+	Cooling80	Cooling80
+	Cooling82	Cooling82
+	Copyright Status	Copyright Status
+	Copyright Notice	Copyright Notice
+	Document Title	Document Title
+	Copyrighted	Copyrighted
+	Corners	Corners
+	Correct C A	Correct C A
+	Correct Distortion	Correct Distortion
+	Correct Vignette	Correct Vignette
+	Cross Process	Cross Process
+	Current	Current
+	Curve Darks	Curve Darks
+	Curve Highlights	Curve Highlights
+	Curve Lights	Curve Lights
+	Curve Shadows	Curve Shadows
+	Curve Splits	Curve Splits
+	Data	Data
+	Data Sets as Files	Data Sets as Files
+	Day For Night	Day For Night
+	Define Brush Preset	Define Brush Preset
+	Define Custom Shape	Define Custom Shape
+	Define Pattern	Define Pattern
+	Digits	Digits
+	Duplicate	Duplicate
+	Duration	Duration
+	Edge Extension	Edge Extension
+	Errors	Errors
+	Export Contents	Export Contents
+	Export Preferences	Export Preferences
+	Extensions	Extensions
+	Faded Film	Faded Film
+	Fast	Fast
+	Find and Replace Text	Find and Replace Text
+	First Line Indent	First Line Indent
+	Fit Image	Fit Image
+	Flame	Flame
+	Generic	Generic
+	Glyph	Glyph
+	Grade Balance	Grade Balance
+	Grade Blending	Grade Blending
+	Grade Global	Grade Global
+	Grade Highlights	Grade Highlights
+	Grade Midtones	Grade Midtones
+	Grade Shadows	Grade Shadows
+	Grain Amount	Grain Amount
+	Grain Roughness	Grain Roughness
+	Grain Size	Grain Size
+	Graphic and web	Graphic and web
+	Gray:	Gray:
+	Grid  (⌘')	Grid  (⌘')
+	Group from Layers	Group from Layers
+	Hand	Hand
+	Healing	Healing
+	Hsl Hue	Hsl Hue
+	Hsl Lum	Hsl Lum
+	Hsl Sat	Hsl Sat
+	Image Processor	Image Processor
+	Import…	Import…
+	In	In
+	In Black	In Black
+	In White	In White
+	Justify	Justify
+	Keywords	Keywords
+	Layer Comps to Files	Layer Comps to Files
+	Layer Content Options	Layer Content Options
+	Layer from Background	Layer from Background
+	Layers to Files	Layers to Files
+	Legacy	Legacy
+	Libraries	Libraries
+	Load Files into Stack	Load Files into Stack
+	Load Selection	Load Selection
+	Location	Location
+	Loop	Loop
+	Lum	Lum
+	Lut	Lut
+	Mac OS	Mac OS
+	Map Layer	Map Layer
+	Mask	Mask
+	Measure	Measure
+	Mono Contrast	Mono Contrast
+	New document	New document
+	Noise Color	Noise Color
+	Noise Color Detail	Noise Color Detail
+	Noise Luminance	Noise Luminance
+	Noise Luminance Detail	Noise Luminance Detail
+	Open As	Open As
+	Opening	Opening
+	Operation	Operation
+	Out	Out
+	Out Black	Out Black
+	Out White	Out White
+	Path:	Path:
+	Paths to Illustrator	Paths to Illustrator
+	Pen	Pen
+	Picture Frame	Picture Frame
+	Pins	Pins
+	Pixel	Pixel
+	Plane	Plane
+	Planes	Planes
+	Point Curve	Point Curve
+	Point Curve Blue	Point Curve Blue
+	Point Curve Green	Point Curve Green
+	Point Curve Red	Point Curve Red
+	Profile	Profile
+	Public Domain	Public Domain
+	Raw Defaults	Raw Defaults
+	Red Cyan	Red Cyan
+	Rename Group	Rename Group
+	Render Video	Render Video
+	Resolve Missing Fonts	Resolve Missing Fonts
+	Result	Result
+	Sampler	Sampler
+	Sat	Sat
+	Save As	Save As
+	Save Selection	Save Selection
+	Save a Copy	Save a Copy
+	Settings:	Settings:
+	Sharpen Amount	Sharpen Amount
+	Sharpen Detail	Sharpen Detail
+	Sharpen Masking	Sharpen Masking
+	Sharpen Radius	Sharpen Radius
+	Solid Color	Solid Color
+	Source Layer	Source Layer
+	Spacing:	Spacing:
+	Spot Healing	Spot Healing
+	Spot:	Spot:
+	Statistics	Statistics
+	Step Backward	Step Backward
+	Stop	Stop
+	Stops	Stops
+	Strokes	Strokes
+	Teal Orange	Teal Orange
+	Tilt	Tilt
+	Time	Time
+	Timing	Timing
+	Tint Color	Tint Color
+	Tool	Tool
+	Units	Units
+	Variable Data Sets	Variable Data Sets
+	Vignette Amount	Vignette Amount
+	Vignette Feather	Vignette Feather
+	Vignette Highlights	Vignette Highlights
+	Vignette Midpoint	Vignette Midpoint
+	Vignette Roundness	Vignette Roundness
+	Vignette Style	Vignette Style
+	Wand	Wand
+	Warm	Warm
+	Warming L B A	Warming L B A
+	Warming81	Warming81
+	Warming85	Warming85
+	Wetness	Wetness
+	Working	Working
+	sRGB	sRGB
+	{zoom}%	{zoom}%
+	10 fps	10 fps
+	15 fps	15 fps
+	24 fps	24 fps
+	25 fps	25 fps
+	30 fps	30 fps
+	3D	3D
+	3D…	3D…
+	ACES	ACES
+	AI Integrations	AI Integrations
+	Accurate	Accurate
+	Actual Color	Actual Color
+	Add Pins	Add Pins
+	Add a mask  (from the selection; ⌥ inverts)	Add a mask  (from the selection; ⌥ inverts)
+	Add to selection  (⇧)	Add to selection  (⇧)
+	Adds grain to the soft edges of the brush tip.	Adds grain to the soft edges of the brush tip.
+	Adjustment Layer	Adjustment Layer
+	Adobe Every-line Composer	Adobe Every-line Composer
+	Adobe PDF Presets…	Adobe PDF Presets…
+	Adobe RGB (1998)	Adobe RGB (1998)
+	Adobe Single-line Composer	Adobe Single-line Composer
+	Advanced Controls	Advanced Controls
+	After (X)	After (X)
+	Airbrush: keeps painting while the pointer rests.	Airbrush: keeps painting while the pointer rests.
+	Alignment	Alignment
+	Alternates for Current Selection	Alternates for Current Selection
+	Aperture	Aperture
+	Apple RGB	Apple RGB
+	Art History Brush	Art History Brush
+	Artboards to PDF	Artboards to PDF
+	Ask Before Saving Saved Embedded	Ask Before Saving Saved Embedded
+	Ask When Pasting	Ask When Pasting
+	Aspect Ratio	Aspect Ratio
+	Audio	Audio
+	Auto Clean Brush	Auto Clean Brush
+	Automatically Create First Snapshot	Automatically Create First Snapshot
+	Automatically Create New Snapshot When Saving	Automatically Create New Snapshot When Saving
+	Avoid Widows/Orphans	Avoid Widows/Orphans
+	Background from Layer	Background from Layer
+	Blend RGB Colors Using Gamma 1.0	Blend RGB Colors Using Gamma 1.0
+	Brush Tip	Brush Tip
+	Byline	Byline
+	Byline Title	Byline Title
+	CIE RGB	CIE RGB
+	CMYK:	CMYK:
+	Camera Calibration	Camera Calibration
+	Camera Data	Camera Data
+	Camera Make	Camera Make
+	Camera Model	Camera Model
+	Canvas rotation	Canvas rotation
+	Caption Credits	Caption Credits
+	Capture Comp	Capture Comp
+	City	City
+	Clear History	Clear History
+	Click the first point or press ↵ to close · Esc cancels	Click the first point or press ↵ to close · Esc cancels
+	Click to add a point · drag off or ⌘/Ctrl-click or Delete to remove	Click to add a point · drag off or ⌘/Ctrl-click or Delete to remove
+	Click to apply, ⌥-click to clear overrides, double-click for Style Options	Click to apply, ⌥-click to clear overrides, double-click for Style Options
+	Click to zoom in  ·  ⌥-click to zoom out	Click to zoom in  ·  ⌥-click to zoom out
+	Click: corner · Drag: smooth · Click first point: close · ↩ finish · Esc cancel	Click: corner · Drag: smooth · Click first point: close · ↩ finish · Esc cancel
+	Coerce to sRGB	Coerce to sRGB
+	Collapse group  (⌥-click: all groups)	Collapse group  (⌥-click: all groups)
+	Color Management Policies	Color Management Policies
+	Color Noise Reduction	Color Noise Reduction
+	Color Profile	Color Profile
+	Color indicates	Color indicates
+	ColorMatch RGB	ColorMatch RGB
+	ColorSync	ColorSync
+	Commit Perspective Warp (↩)	Commit Perspective Warp (↩)
+	Commit Puppet Warp (↩)	Commit Puppet Warp (↩)
+	Commit any current edits (⌘↩)	Commit any current edits (⌘↩)
+	Commit current crop operation  (↵)	Commit current crop operation  (↵)
+	Commit transform (↩)	Commit transform (↩)
+	Commit warp (↩)	Commit warp (↩)
+	Compatibility	Compatibility
+	Condensed	Condensed
+	Convert Frames > Video Layers	Convert Frames > Video Layers
+	Convert to Grayscale	Convert to Grayscale
+	Copyright Info URL	Copyright Info URL
+	Country	Country
+	Create Date	Create Date
+	Create Multiple Picture Packages	Create Multiple Picture Packages
+	Create Plane	Create Plane
+	Create Snapshot	Create Snapshot
+	Create a new layer  (⇧⌘N)	Create a new layer  (⇧⌘N)
+	Create new count group	Create new count group
+	Create new layer	Create new layer
+	Create new set	Create new set
+	Credit	Credit
+	Current Time	Current Time
+	Custom Pixel Aspect Ratio	Custom Pixel Aspect Ratio
+	Custom pattern	Custom pattern
+	Date Created	Date Created
+	DateTime Original	DateTime Original
+	Defaults restored.	Defaults restored.
+	Delete Layer…	Delete Layer…
+	Delete Pins	Delete Pins
+	Delete Preset…	Delete Preset…
+	Delete Smart Filters	Delete Smart Filters
+	Delete Snapshot	Delete Snapshot
+	Desaturate Monitor Colors By	Desaturate Monitor Colors By
+	Detect Faces	Detect Faces
+	Direction of Stroke	Direction of Stroke
+	Do you want to save you made to “{name}” before quitting?	Do you want to save you made to “{name}” before quitting?
+	Document Size	Document Size
+	Dodge/Burn	Dodge/Burn
+	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract	Drag (lasso) or click points (polygonal) · {add} add · {sub} subtract
+	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels
+	Drag to move the layer	Drag to move the layer
+	Duplicated selection name	Duplicated selection name
+	Dynamics	Dynamics
+	EXIF Version	EXIF Version
+	Edit Plane	Edit Plane
+	Edit Toolbar	Edit Toolbar
+	Email	Email
+	Embed profiles	Embed profiles
+	Enable Smart Filters	Enable Smart Filters
+	Enable Timeline Quick Config	Enable Timeline Quick Config
+	Enter description…	Enter description…
+	Error File	Error File
+	Expand All Groups	Expand All Groups
+	Expand group  (⌥-click: all groups)	Expand group  (⌥-click: all groups)
+	Exposure Program	Exposure Program
+	Extra Bold	Extra Bold
+	Extra Light	Extra Light
+	Fill Light	Fill Light
+	First Color Readout	First Color Readout
+	Flash	Flash
+	Flatten Frames Into Clips	Flatten Frames Into Clips
+	Flatten Frames Into Layers	Flatten Frames Into Layers
+	Focal Length35mm	Focal Length35mm
+	Frame Duration	Frame Duration
+	Frame Sync	Frame Sync
+	GPS	GPS
+	General Blend	General Blend
+	General Brushes	General Brushes
+	Glyph Scaling	Glyph Scaling
+	Go to Layer	Go to Layer
+	Grayscale Slider	Grayscale Slider
+	HDTV (Rec. 709)	HDTV (Rec. 709)
+	HSB Color	HSB Color
+	HSL/Grayscale	HSL/Grayscale
+	Hanging Punctuation	Hanging Punctuation
+	Heal	Heal
+	Heal Auto	Heal Auto
+	Heal Color	Heal Color
+	Heal Off	Heal Off
+	Heal On	Heal On
+	Hide the layer's effects  (⌥-click: all layers)	Hide the layer's effects  (⌥-click: all layers)
+	Humidity	Humidity
+	ISO	ISO
+	ISO Speed	ISO Speed
+	Include ICC Profile	Include ICC Profile
+	Industry Standard	Industry Standard
+	Info Options…	Info Options…
+	Initial Direction of Stroke	Initial Direction of Stroke
+	Install Plug-in	Install Plug-in
+	Intersect with	Intersect with
+	Intersect with selection  (⇧⌥)	Intersect with selection  (⇧⌥)
+	Join the ArtCraft Discord	Join the ArtCraft Discord
+	Keep proportions	Keep proportions
+	Keep view in sync	Keep view in sync
+	Keeps the current texture when switching presets.	Keeps the current texture when switching presets.
+	Last Modified	Last Modified
+	Lens Corrections	Lens Corrections
+	Lens Info	Lens Info
+	Letter Spacing	Letter Spacing
+	Ligature	Ligature
+	Light Source	Light Source
+	Limit Playback	Limit Playback
+	Load 3D LUT	Load 3D LUT
+	Localize Color Clusters	Localize Color Clusters
+	Log Errors To File	Log Errors To File
+	Luminance Smoothness	Luminance Smoothness
+	Mac Crisp	Mac Crisp
+	Mac LCD	Mac LCD
+	Mac Sharp	Mac Sharp
+	Mac Smooth	Mac Smooth
+	Mac Strong	Mac Strong
+	Masked Areas	Masked Areas
+	Merge to HDR Pro	Merge to HDR Pro
+	Metering Mode	Metering Mode
+	Minimalistic	Minimalistic
+	Missing Profiles: Ask When Opening	Missing Profiles: Ask When Opening
+	Modify Date	Modify Date
+	Mouse Controls	Mouse Controls
+	Mouse Coordinates	Mouse Coordinates
+	NTSC (1953)	NTSC (1953)
+	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run PhotoCraft under XWayland with `WAYLAND_DISPLAY= photocraft`.	Native file drag-and-drop is not supported on Wayland yet. Use File › Open, or run PhotoCraft under XWayland with `WAYLAND_DISPLAY= photocraft`.
+	New Brush	New Brush
+	New Channel	New Channel
+	New Layer from Brush	New Layer from Brush
+	New Path	New Path
+	New Selection	New Selection
+	New Snapshot	New Snapshot
+	New Tool Preset	New Tool Preset
+	New Video Group	New Video Group
+	New Video Layer	New Video Layer
+	New channel only	New channel only
+	New document…     ⌘N	New document…     ⌘N
+	Newspaper	Newspaper
+	No Layer Comps	No Layer Comps
+	Nonlinear History	Nonlinear History
+	Note tool	Note tool
+	Object Name / Title	Object Name / Title
+	Opacity Mask	Opacity Mask
+	Open…     ⌘O	Open…     ⌘O
+	Override Action "Save" Commands	Override Action "Save" Commands
+	PAL/SECAM	PAL/SECAM
+	PDF Presentation…	PDF Presentation…
+	Panel Options…	Panel Options…
+	Path to Illustrator…	Path to Illustrator…
+	Perspective Crop	Perspective Crop
+	Phone	Phone
+	Photo (2 × 3 in)	Photo (2 × 3 in)
+	Photo (4 × 6 in)	Photo (4 × 6 in)
+	Photo (5 × 7 in)	Photo (5 × 7 in)
+	Photo (8 × 10 in)	Photo (8 × 10 in)
+	Picture Package…	Picture Package…
+	Play Once	Play Once
+	Preset Name:	Preset Name:
+	Press keys	Press keys
+	ProPhoto RGB	ProPhoto RGB
+	Profile Mismatches: Ask When Opening	Profile Mismatches: Ask When Opening
+	Province / State	Province / State
+	Quick Sync	Quick Sync
+	RGB:	RGB:
+	Raw Data	Raw Data
+	Recent Items	Recent Items
+	Reference point location	Reference point location
+	Rename Tool Preset	Rename Tool Preset
+	Report an Issue	Report an Issue
+	Restore last viewed comp	Restore last viewed comp
+	Roman	Roman
+	Roman Hanging Punctuation	Roman Hanging Punctuation
+	Rotate Auto	Rotate Auto
+	Rotate Fixed	Rotate Fixed
+	Ruler Units	Ruler Units
+	Rulers  (⌘R)	Rulers  (⌘R)
+	SMPTE C	SMPTE C
+	Saved Multichannel	Saved Multichannel
+	Scale Horizontally	Scale Horizontally
+	Scale Vertically	Scale Vertically
+	Scrubby Zoom	Scrubby Zoom
+	Search commands (⌘K)	Search commands (⌘K)
+	Search commands, tools and panels	Search commands, tools and panels
+	Second Color Readout	Second Color Readout
+	Select All Layers	Select All Layers
+	Select Folder…	Select Folder…
+	Select Plane	Select Plane
+	Select Similar Colors	Select Similar Colors
+	Selected Areas	Selected Areas
+	Semi Bold	Semi Bold
+	Set New Snapshot as Default	Set New Snapshot as Default
+	Set Start Timecode…	Set Start Timecode…
+	Show Guides  (⌘;)	Show Guides  (⌘;)
+	Show New Snapshot Dialog by Default	Show New Snapshot Dialog by Default
+	Show the layer's effects  (⌥-click: all layers)	Show the layer's effects  (⌥-click: all layers)
+	Shutter Speed	Shutter Speed
+	Single Word Justification	Single Word Justification
+	Snapshot 1	Snapshot 1
+	Snapshots	Snapshots
+	Split Toning	Split Toning
+	Split at Playhead	Split at Playhead
+	Spot Channel	Spot Channel
+	Spot Color	Spot Color
+	Status Information	Status Information
+	Step Forward	Step Forward
+	Stop For Errors	Stop For Errors
+	Subject Distance	Subject Distance
+	Subscript	Subscript
+	Subtract from	Subtract from
+	Subtract from selection  (⌥)	Subtract from selection  (⌥)
+	Superscript	Superscript
+	Supplemental Categories	Supplemental Categories
+	Technology Previews	Technology Previews
+	Technology Previews…	Technology Previews…
+	Timecode	Timecode
+	Toggle reference point	Toggle reference point
+	Tone Curve	Tone Curve
+	Toolbars	Toolbars
+	Total Ink	Total Ink
+	Transmission Reference	Transmission Reference
+	URLs	URLs
+	Ultra Bold	Ultra Bold
+	Ultra Light	Ultra Light
+	Uncoated CMYK	Uncoated CMYK
+	Unix	Unix
+	Urgency	Urgency
+	Use File › Open to open an image.	Use File › Open to open an image.
+	Uses the foreground and background colors.	Uses the foreground and background colors.
+	View menu	View menu
+	WIA Support	WIA Support
+	Watercolour look: lighter interior, darker rims.	Watercolour look: lighter interior, darker rims.
+	Web Color	Web Color
+	Web Photo Gallery…	Web Photo Gallery…
+	Wide Gamut RGB	Wide Gamut RGB
+	Width and Height	Width and Height
+	Word Spacing	Word Spacing
+	Working Gray Plate	Working Gray Plate
+	Working Space	Working Space
+	Working Spaces	Working Spaces
+	{mode} Color · {bits} bit	{mode} Color · {bits} bit
+	↑↓ navigate   ↵ run   esc close	↑↓ navigate   ↵ run   esc close
+@id	select.all	select.all
+	Color to Alpha…	Color to Alpha…
+	Transparency Threshold	Transparency Threshold
+	Opacity Threshold	Opacity Threshold
+	PhotoCraft — Screen Color Picker	PhotoCraft — Screen Color Picker
+	Rasterize svg groups deeper than	Rasterize svg groups deeper than
+	0 turns this threshold off; SVG groups nested deeper than 100 levels are always rasterized.	0 turns this threshold off; SVG groups nested deeper than 100 levels are always rasterized.
+	Rule of Thirds	Rule of Thirds
+	Golden Ratio	Golden Ratio
+	Golden Spiral	Golden Spiral
+	Auto Show Overlay	Auto Show Overlay
+	Always Show Overlay	Always Show Overlay
+	Never Show Overlay	Never Show Overlay
+	Cycle Overlay	Cycle Overlay
+	Cycle Orientation	Cycle Orientation
+	Set the overlay options for the Crop tool	Set the overlay options for the Crop tool
+	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.
+	Color Picker (Layer Style Color)	Color Picker (Layer Style Color)
+	Auto Hide Notifications	Auto Hide Notifications
+	Notification Duration (seconds)	Notification Duration (seconds)
+	Bundle Arrow-Key Nudges	Bundle Arrow-Key Nudges
+	Nudge Bundle Pause (ms)	Nudge Bundle Pause (ms)
+	Appearance Mode	Appearance Mode
+	Dark Theme	Dark Theme
+	Light Theme	Light Theme
+	Pro Medium	Pro Medium
+	Studio Light	Studio Light
+	Next Appearance Mode	Next Appearance Mode
+	Sync with system	Sync with system
+	Active	Active
+	Color Picker (Solid Color)	Color Picker (Solid Color)
+	Straighten the image by drawing a line on it	Straighten the image by drawing a line on it
+	Set additional Crop options	Set additional Crop options
+	Show Cropped Area	Show Cropped Area
+	Enable Crop Shield	Enable Crop Shield
+	Match Canvas	Match Canvas
+	Auto Adjust Opacity	Auto Adjust Opacity
+	Crop Shield color	Crop Shield color
+	Color Picker (Crop Shield Color)	Color Picker (Crop Shield Color)
+	From Center	From Center
+	Link radii	Link radii
+	Star Ratio:	Star Ratio:
+	Create Rectangle	Create Rectangle
+	Create Ellipse	Create Ellipse
+	Create Triangle	Create Triangle
+	Create Polygon	Create Polygon
+	Pressure curve	Pressure curve
+	Click to add a point, right-click to remove	Click to add a point, right-click to remove
+	Some brush presets could not be loaded	Some brush presets could not be loaded
+	Retry saving presets	Retry saving presets
+	Brush preset changes are not saved: {error}	Brush preset changes are not saved: {error}
+	Keep this tab open to retain your brushes.	Keep this tab open to retain your brushes.
+	Browser storage is unavailable; brushes are session-only. Keep this tab open to retain them.	Browser storage is unavailable; brushes are session-only. Keep this tab open to retain them.
+	Saving brush presets… Keep this tab open until saving finishes.	Saving brush presets… Keep this tab open until saving finishes.
+	Reflect	Reflect
+	Glow	Glow
+	Negation	Negation
+	XOR	XOR
+	Color Burn (Paint.NET)	Color Burn (Paint.NET)
+	Color Dodge (Paint.NET)	Color Dodge (Paint.NET)
+	Stroke Options	Stroke Options
+	Solid	Solid
+	Dashed	Dashed
+	Dotted	Dotted
+	Caps	Caps
+	Butt / Flat	Butt / Flat
+	Miter	Miter
+	Round	Round
+	Bevel	Bevel
+	Miter limit	Miter limit
+	Dashed line	Dashed line
+	Dash	Dash
+	Gap	Gap
+	Dash / gap lengths × stroke width	Dash / gap lengths × stroke width
+	Add pair	Add pair
+	Remove pair	Remove pair
+	Dash offset	Dash offset
+	Open paths use centered strokes	Open paths use centered strokes
+	Use finite lengths and a positive pattern total	Use finite lengths and a positive pattern total
+	No subject found — try Object Selection or the Lasso	No subject found — try Object Selection or the Lasso
+	Quick Selection found nothing there	Quick Selection found nothing there
+	Object Selection found nothing there — try a tighter rectangle	Object Selection found nothing there — try a tighter rectangle
+	No subject found — try a rectangle around the object	No subject found — try a rectangle around the object
+	Click the first point or press {key} to close · {del} removes a point · Esc cancels	Click the first point or press {key} to close · {del} removes a point · Esc cancels
+	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close
+	Follows only edges this close to the pointer ([ and ] change it)	Follows only edges this close to the pointer ([ and ] change it)
+	Higher values follow only edges that contrast sharply with their surroundings	Higher values follow only edges that contrast sharply with their surroundings
+	How often fastening points are placed by themselves	How often fastening points are placed by themselves
+	Appearance Settings…	Appearance Settings…
+	Add to favorites	Add to favorites
+	Remove from favorites	Remove from favorites
+cameraData	Make	Make
+cameraData	Model	Model
+cameraData	Date Taken	Date Taken
+cameraData	Exposure	Exposure
+cameraData	F-Stop	F-Stop
+cameraData	ISO Speed	ISO Speed
+cameraData	Focal Length	Focal Length
+cameraData	Focal Length (35 mm)	Focal Length (35 mm)
+cameraData	Lens	Lens
+	Activate Panel	Activate Panel
+	Change Panel Group	Change Panel Group
+	Change Panel Layout	Change Panel Layout
+	Close Panel	Close Panel
+	Dock Panel	Dock Panel
+	Float Panel	Float Panel
+	Move Panel	Move Panel
+	Group with	Group with
+	Panel menu	Panel menu
+	Resize panel window	Resize panel window
+	Resize panels	Resize panels
+	Use Classic Mode	Use Classic Mode
+	Auto Center Preview	Auto Center Preview
+	Next Document	Next Document
+	Previous Document	Previous Document
+	W x H x Resolution	W x H x Resolution
+	Front Image	Front Image
+	Frame Tool	Frame Tool
+	Create a new rectangular frame	Create a new rectangular frame
+	Create a new elliptical frame	Create a new elliptical frame
+	Include in playback	Include in playback
+	Perspective Crop Tool	Perspective Crop Tool
+	Show Grid	Show Grid
+	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels	Drag a box or click four corners · drag the corners onto the edges of a skewed shape · {commit} commits · Esc cancels
+	Artboard Tool	Artboard Tool
+	Make Portrait	Make Portrait
+	Make Landscape	Make Landscape
+	Add New Artboard	Add New Artboard
+	Freeform Pen Tool	Freeform Pen Tool
+	Curvature Pen Tool	Curvature Pen Tool
+	Curve Fit:	Curve Fit:
+	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close
+	Click: smooth point · Double-click: corner · Drag a point: move · Click first point: close · {key} finish	Click: smooth point · Double-click: corner · Drag a point: move · Click first point: close · {key} finish
+	New Crop Preset…	New Crop Preset…
+	Delete Crop Preset…	Delete Crop Preset…
+	Select the crop presets to delete:	Select the crop presets to delete:
+	Select the crop presets to delete	Select the crop presets to delete
+	Enter a name for the crop preset	Enter a name for the crop preset
+	There is no crop size or ratio to save	There is no crop size or ratio to save
+	Scale:	Scale:
+	Snap to Origin	Snap to Origin
+	Search settings…	Search settings…
+	No matching settings	No matching settings
+	Sampling Brush Tool	Sampling Brush Tool
+	Sampling Area Overlay	Sampling Area Overlay
+	Show Sampling Area	Show Sampling Area
+	Indicates	Indicates
+	Sampling Area	Sampling Area
+	Excluded Area	Excluded Area
+	Sampling Area Options	Sampling Area Options
+	Rectangular	Rectangular
+	Fill Settings	Fill Settings
+	Rotation Adaptation	Rotation Adaptation
+	Very High	Very High
+	Full	Full
+	Mirror	Mirror
+	Output Settings	Output Settings
+	Output To	Output To
+	Animation Options	Animation Options
+	Entire Document	Entire Document
+	Filter Options	Filter Options
+	Layer Bounds	Layer Bounds
+	Layers Panel Options	Layers Panel Options
+	New Artboard…	New Artboard…
+	New Group…	New Group…
+	Prevent Auto-Nesting	Prevent Auto-Nesting
+	Show Layers	Show Layers
+	Thumbnail Contents	Thumbnail Contents
+	Thumbnail Size	Thumbnail Size
+	Use Default Masks on Fill Layers	Use Default Masks on Fill Layers
+	Expand New Effects	Expand New Effects
+	Add “copy” to Copied Layers and Groups	Add “copy” to Copied Layers and Groups
+	Preview on canvas when reordering layers	Preview on canvas when reordering layers
+	Show layer mask badges	Show layer mask badges
+	Blending Options ({filter})	Blending Options ({filter})
+	Hide the layer's effects and Smart Filters  ({key}-click: all layers)	Hide the layer's effects and Smart Filters  ({key}-click: all layers)
+	Show the layer's effects and Smart Filters  ({key}-click: all layers)	Show the layer's effects and Smart Filters  ({key}-click: all layers)
+	Wait for the current job to finish.	Wait for the current job to finish.
+	The document or Smart Filter changed. Reopen its dialog.	The document or Smart Filter changed. Reopen its dialog.
+	Opacity must be between 0% and 100%.	Opacity must be between 0% and 100%.
+	Dissolve is approximated: it blends without Photoshop's dither.	Dissolve is approximated: it blends without Photoshop's dither.
+	Loading fonts…	Loading fonts…
+	Response curve	Response curve
+	Simulate Pressure	Simulate Pressure
+	Stroke Path…	Stroke Path…
+	Background Eraser	Background Eraser
+	Healing Brush	Healing Brush
+	Spot Healing Brush	Spot Healing Brush
+	Smudge	Smudge
+	Amount:	Amount:
+	Protect:	Protect:
+	Protect skin tones	Protect skin tones
+	Edit points to modify the curve	Edit points to modify the curve
+	Draw to modify the curve	Draw to modify the curve
+curves	Smooth	Smooth
+	Smooth the curve values	Smooth the curve values
+	Drag to draw the curve · {key}-click draws a straight line	Drag to draw the curve · {key}-click draws a straight line
+	Grid Size:	Grid Size:
+	Vanishing Point: click four corners to create a plane	Vanishing Point: click four corners to create a plane
+	Vanishing Point is not active	Vanishing Point is not active
+	Apply Vanishing Point ({key})	Apply Vanishing Point ({key})
+	Alt-click a plane to set the clone source	Alt-click a plane to set the clone source
+	Too many clone strokes: apply Vanishing Point first	Too many clone strokes: apply Vanishing Point first
+	Fix the red plane first: its corners must form a convex quad	Fix the red plane first: its corners must form a convex quad
+	Onion Skin	Onion Skin
+	Marching Ants	Marching Ants
+	On Black	On Black
+	On White	On White
+	On Layers	On Layers
+	Show Edge	Show Edge
+	Show Original	Show Original
+	F cycles the views; hold X to see the image	F cycles the views; hold X to see the image
+	Refine Edge Brush (R)	Refine Edge Brush (R)
+	Expand Detection Area	Expand Detection Area
+	Restore Original Edge	Restore Original Edge
+	Paint over hair or fur on the image; Alt paints the other mode	Paint over hair or fur on the image; Alt paints the other mode
+	Clear Brush Strokes	Clear Brush Strokes
+	Show rulers	Show rulers
+	Presentation	Presentation
+	Click to place · Alt-click or drag off-canvas to remove	Click to place · Alt-click or drag off-canvas to remove
+	No document open	No document open
+	{n} of {max} sample points	{n} of {max} sample points
+	New Snapshot…	New Snapshot…
+	History Options…	History Options…
+	Allow Non-Linear History	Allow Non-Linear History
+	Make Layer Visibility Changes Undoable	Make Layer Visibility Changes Undoable
+	Emulsion Down	Emulsion Down
+	Functions	Functions
+	Print Resolution:	Print Resolution:
+	Use Previous Layer to Create Clipping Mask	Use Previous Layer to Create Clipping Mask
+	Fill with {mode}-neutral color (white)	Fill with {mode}-neutral color (white)
+	Fill with {mode}-neutral color (black)	Fill with {mode}-neutral color (black)
+	Fill with {mode}-neutral color (50% gray)	Fill with {mode}-neutral color (50% gray)
+	(No neutral color exists for {mode} mode.)	(No neutral color exists for {mode} mode.)
+	Apply mask to layer before removing?	Apply mask to layer before removing?
+	The layer or its mask changed. Drag the mask onto the Trash again.	The layer or its mask changed. Drag the mask onto the Trash again.
+	Delete the vector mask?	Delete the vector mask?
+@plural	Exported {n} swatch to {file}|Exported {n} swatches to {file}	Exported {n} swatches to {file}
+@plural	Imported {n} brush from {group}|Imported {n} brushes from {group}	Imported {n} brushes from {group}
+@plural	Imported {n} swatch from {file}|Imported {n} swatches from {file}	Imported {n} swatches from {file}
+@plural	Played {n} step|Played {n} steps	Played {n} steps
+@plural	Updated {n} linked smart object changed on disk|Updated {n} linked smart objects changed on disk	Updated {n} linked smart objects changed on disk
+@plural	Saved for Web: {n} file|Saved for Web: {n} files	Saved for Web: {n} files
+@plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.
+@plural	{n} plane|{n} planes	{n} planes
+@plural	{n} preset|{n} presets	{n} presets
+@plural	{n} sample point removed|{n} sample points removed	{n} sample points removed
+@plural	{n} slice|{n} slices	{n} slices
+@plural	{n} step|{n} steps	{n} steps
+@plural	{warning} (+{n} more brush preset warning)|{warning} (+{n} more brush preset warnings)	{warning} (+{n} more brush preset warnings)
+@plural	{what} with {n} warning|{what} with {n} warnings	{what} with {n} warnings
+	Light Blue	Light Blue
+	Light Red	Light Red
+	Medium Blue	Medium Blue
+	Light Gray	Light Gray
+	Object Finder	Object Finder
+	No object found there — drag a rectangle around it	No object found there — drag a rectangle around it
+	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels
+	Remove after each stroke	Remove after each stroke
+	Apply the removal ({key})	Apply the removal ({key})
+	Strokes to remove: {n} (Enter applies, Esc cancels)	Strokes to remove: {n} (Enter applies, Esc cancels)
+	Load Contours…	Load Contours…
+	Replace Contours…	Replace Contours…
+	Save Contours…	Save Contours…
+	Delete Contour	Delete Contour
+	Loaded contours from {file}	Loaded contours from {file}
+	Saved contours to {file}	Saved contours to {file}
+	Show home recent files	Show home recent files
+	Load Actions…	Load Actions…
+	Save Actions…	Save Actions…
+	New Action…	New Action…
+	Start Recording	Start Recording
+	Stop Recording	Stop Recording
+	{name} (Photoshop)	{name} (Photoshop)
+	{message} ({note})	{message} ({note})
+@plural	Loaded {n} action from {file}|Loaded {n} actions from {file}	Loaded {n} actions from {file}
+@plural	{n} step has no PhotoCraft equivalent yet|{n} steps have no PhotoCraft equivalent yet	{n} steps have no PhotoCraft equivalent yet
+@plural	Saved {n} action to {file}|Saved {n} actions to {file}	Saved {n} actions to {file}
+@plural	{n} step with no Photoshop equivalent left out|{n} steps with no Photoshop equivalent left out	{n} steps with no Photoshop equivalent left out
+	File Naming	File Naming
+	Starting serial	Starting serial
+	Insert Stop…	Insert Stop…
+	Save Set…	Save Set…
+	Message:	Message:
+	Allow Continue	Allow Continue
+	Show dialog during playback	Show dialog during playback
+	Select an action first	Select an action first
+	Action playback stopped	Action playback stopped
+	Step {step} is waiting for its dialog	Step {step} is waiting for its dialog
+@plural	{n} action|{n} actions	{n} actions
+	Background (Default)	Background (Default)
+	Include All Subfolders	Include All Subfolders
+	Forward Warp	Forward Warp
+	Twirl Clockwise	Twirl Clockwise
+	Twirl Counterclockwise	Twirl Counterclockwise
+	Pucker	Pucker
+	Bloat	Bloat
+	Push Left	Push Left
+	Freeze Mask	Freeze Mask
+	Thaw Mask	Thaw Mask
+	Convert to Alpha Channel	Convert to Alpha Channel
+	Delete Channel	Delete Channel
+	Duplicate Channel	Duplicate Channel
+	Exit Quick Mask	Exit Quick Mask
+	Merge Channels…	Merge Channels…
+	Merge Spot Channel	Merge Spot Channel
+	New Channel…	New Channel…
+	New Spot Channel…	New Spot Channel…
+	Rename Channel…	Rename Channel…
+	Split Channels	Split Channels
+	Save Path	Save Path
+	General Blending	General Blending
+	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)
+	Basic Latin	Basic Latin
+	Latin 1	Latin 1
+	Latin Extended-A	Latin Extended-A
+	Latin Extended-B	Latin Extended-B
+	Greek	Greek
+	Cyrillic	Cyrillic
+	Numbers	Numbers
+	Currency	Currency
+	Math Symbols	Math Symbols
+	Arrows	Arrows
+	Bend	Bend
+	Horizontal Distortion	Horizontal Distortion
+	Vertical Distortion	Vertical Distortion
+	Based On	Based On
+	Source Channel	Source Channel
+	Source Invert	Source Invert
+	Mask Channel	Mask Channel
+	Source1 Channel	Source1 Channel
+	Source1 Invert	Source1 Invert
+	Source2 Channel	Source2 Channel
+	Source2 Invert	Source2 Invert
+	R g b	R g b
+	Dark Gray	Dark Gray
+	Medium Gray	Medium Gray
+	Select Custom Color…	Select Custom Color…
+	Current Layer:	Current Layer:
+	Underlying Layer:	Underlying Layer:
+	Blend Interior Effects as Group	Blend Interior Effects as Group
+	Blend Clipped Layers as Group	Blend Clipped Layers as Group
+	Transparency Shapes Layer	Transparency Shapes Layer
+	Layer Mask Hides Effects	Layer Mask Hides Effects
+	Vector Mask Hides Effects	Vector Mask Hides Effects
+	Auto Add/Delete	Auto Add/Delete
+	Don't also tick Mirror Image in Print Settings…: the two flips cancel out.	Don't also tick Mirror Image in Print Settings…: the two flips cancel out.
+	Print Settings…	Print Settings…
+	Remember to turn off the printer's own colour management in Print Settings…	Remember to turn off the printer's own colour management in Print Settings…
+	Sent to {printer}	Sent to {printer}
+	set in Print Settings…	set in Print Settings…
+	Drag to pan · Scroll to zoom · Double-click to fit	Drag to pan · Scroll to zoom · Double-click to fit
+	Clear Brush Controls	Clear Brush Controls
+	Reset All Locked Settings	Reset All Locked Settings
+	Copy Texture to Other Tools	Copy Texture to Other Tools
+	ICO is limited to 256 × 256 pixels	ICO is limited to 256 × 256 pixels
+	Show Favorite Fonts	Show Favorite Fonts
+	No favorite fonts yet: click the star beside a font to add it.	No favorite fonts yet: click the star beside a font to add it.
+	Favorite fonts	Favorite fonts
+	Add to Favorites	Add to Favorites
+	Remove from Favorites	Remove from Favorites
+	Show All Fonts	Show All Fonts
+	All Classes	All Classes
+	Blackletter	Blackletter
+	Decorative	Decorative
+	Font preview:	Font preview:
+	Handwritten	Handwritten
+	Hide Font Classes	Hide Font Classes
+	Hide Styles	Hide Styles
+	Monospace	Monospace
+	No fonts match these filters.	No fonts match these filters.
+	No similar fonts: the current font doesn't say what it looks like.	No similar fonts: the current font doesn't say what it looks like.
+	OpenType font	OpenType font
+	Sans Serif	Sans Serif
+	Script	Script
+	Serif	Serif
+	Show Font Classes	Show Font Classes
+	Show Similar Fonts	Show Similar Fonts
+	Show Styles	Show Styles
+	Show Variable Fonts	Show Variable Fonts
+	Slab Serif	Slab Serif
+	TrueType font	TrueType font
+	Variable font	Variable font
+	Calibration	Calibration
+	Red Primary	Red Primary
+	Green Primary	Green Primary
+	Blue Primary	Blue Primary
+	Write xmp sidecars	Write xmp sidecars
+	Set the tone sliders from the image	Set the tone sliders from the image
+	Settings from {name}	Settings from {name}
+	Settings from {name}; {count} not supported: {names}	Settings from {name}; {count} not supported: {names}
+	Could not write {name}: {error}	Could not write {name}: {error}
+	Kept {name}: written by another application	Kept {name}: written by another application
+	Shadow Tint	Shadow Tint
+	Check for Updates…	Check for Updates…
+	Open the release page to choose an installer for your system.	Open the release page to choose an installer for your system.
+	Automatically Check for Updates	Automatically Check for Updates
+	Paints from the History panel's source state	Paints from the History panel's source state
+	Sets the source for the history brush	Sets the source for the history brush
+	Highlight Mode	Highlight Mode
+	Highlight Color	Highlight Color
+	Highlight Opacity	Highlight Opacity
+	Shadow Mode	Shadow Mode
+	Shadow Color	Shadow Color
+	Shadow Opacity	Shadow Opacity
+	Use the embedded profile ({profile})	Use the embedded profile ({profile})
+	Convert to the working space ({profile})	Convert to the working space ({profile})
+	Remember this choice for future images	Remember this choice for future images
+	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.
+	Button Mode	Button Mode
+	Button Mode On	Button Mode On
+	Darken Interface	Darken Interface
+	Lighten Interface	Lighten Interface
+	Technique	Technique
+	Chisel Hard	Chisel Hard
+	Chisel Soft	Chisel Soft
+	Open color-less EXR as ACEScg	Open color-less EXR as ACEScg
+	Do not append "copy" to filename when saving a copy	Do not append "copy" to filename when saving a copy
+	Edit Selected Guides	Edit Selected Guides
+	Clear Selected Guides	Clear Selected Guides
+	Bicubic Automatic	Bicubic Automatic
+	Bicubic Smoother	Bicubic Smoother
+	Bicubic Sharper	Bicubic Sharper
+	Pasting from other apps is unavailable	Pasting from other apps is unavailable
+	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.
+	To paste from other apps, start PhotoCraft under XWayland: `{command}`	To paste from other apps, start PhotoCraft under XWayland: `{command}`
+	Nothing to paste: PhotoCraft can't read the system clipboard here	Nothing to paste: PhotoCraft can't read the system clipboard here
+	Delete this set	Delete this set
+	New Set…	New Set…
+	PhotoCraft Defaults	PhotoCraft Defaults
+	Save a list of these shortcuts as a web page	Save a list of these shortcuts as a web page
+	Save the changes to this set	Save the changes to this set
+	Save these shortcuts as a .kys file	Save these shortcuts as a .kys file
+	Save these shortcuts as a new set	Save these shortcuts as a new set
+	Set deleted.	Set deleted.
+	Set saved.	Set saved.
+	Set:	Set:
+	Summarize…	Summarize…
+	There are too many sets: delete one first.	There are too many sets: delete one first.
+	set name	set name
+	{set} (modified)	{set} (modified)
+	Show file name in title	Show file name in title
+	50% Threshold	50% Threshold
+	Pattern Dither	Pattern Dither
+	Diffusion Dither	Diffusion Dither
+	Halftone Screen	Halftone Screen
+	Custom Pattern	Custom Pattern
+	Frequency:	Frequency:
+	Lines/Inch	Lines/Inch
+	Lines/Centimeter	Lines/Centimeter
+	Ellipse	Ellipse
+	Accept and Go to Conflict	Accept and Go to Conflict
+	Changes undone.	Changes undone.
+	Choose a new shortcut for this command, or leave it without one.	Choose a new shortcut for this command, or leave it without one.
+	Put this command's shortcuts back as they were	Put this command's shortcuts back as they were
+	Take the shortcut from the other command and select it	Take the shortcut from the other command and select it
+	Undo Changes	Undo Changes
+	{shortcut} is reserved by the system and can't be assigned.	{shortcut} is reserved by the system and can't be assigned.
+	Low-Latency Drawing (vsync off, applies at next launch)	Low-Latency Drawing (vsync off, applies at next launch)
+	Free Transform is still being applied; try again when it has finished.	Free Transform is still being applied; try again when it has finished.
+	The transform couldn't be applied.	The transform couldn't be applied.
+	Its layers need {needed} of GPU memory; the budget leaves them {budget}.	Its layers need {needed} of GPU memory; the budget leaves them {budget}.
+	Set GPU Memory in Preferences › Performance to what your graphics card can hold, at most 3/8 of its memory. Automatic follows Memory Usage, within a quarter of this computer's memory and 3/8 of the card's, and doesn't count the document against a card whose memory is known. The status bar shows GPU Memory Full while they don't fit.	Set GPU Memory in Preferences › Performance to what your graphics card can hold, at most 3/8 of its memory. Automatic follows Memory Usage, within a quarter of this computer's memory and 3/8 of the card's, and doesn't count the document against a card whose memory is known. The status bar shows GPU Memory Full while they don't fit.
+	GPU Memory Full	GPU Memory Full
+	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.
+	GPU memory budget: {budget}	GPU memory budget: {budget}
+	Graphics memory: {size}	Graphics memory: {size}
+	This document's layers: {needed} of {budget} for layers	This document's layers: {needed} of {budget} for layers
+	This document's layers need {needed} but may hold {budget}: whole-document redraws use the CPU	This document's layers need {needed} but may hold {budget}: whole-document redraws use the CPU
+	GPU Memory (MB, 0 = Automatic)	GPU Memory (MB, 0 = Automatic)
+	{path}: the path is not valid Unicode; save under another name.	{path}: the path is not valid Unicode; save under another name.
+	Replace	Replace
+	{name} was changed by another app after it was opened or saved here.	{name} was changed by another app after it was opened or saved here.
+	Replace it with this document, or cancel and use File › Save As to keep both.	Replace it with this document, or cancel and use File › Save As to keep both.
+	Decrease Brush Size	Decrease Brush Size
+	Increase Brush Size	Increase Brush Size
+	Decrease Brush Hardness	Decrease Brush Hardness
+	Increase Brush Hardness	Increase Brush Hardness
+	Demosaic	Demosaic
+	How the camera's colour filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	How the camera's colour filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.
+	AHD (adaptive homogeneity)	AHD (adaptive homogeneity)
+	Malvar–He–Cutler	Malvar–He–Cutler
+	Hirakawa–Parks: the cleanest edges and the least colour fringing, the slowest.	Hirakawa–Parks: the cleanest edges and the least colour fringing, the slowest.
+	Gradient-corrected interpolation: sharp and fast, with some colour fringing on fine detail.	Gradient-corrected interpolation: sharp and fast, with some colour fringing on fine detail.
+	The fastest and the softest, with colour fringing on fine detail.	The fastest and the softest, with colour fringing on fine detail.
+	“{name}” already exists. Replace it?	“{name}” already exists. Replace it?
+	The name in the save dialog was “{name}”.	The name in the save dialog was “{name}”.
+	Previous Brush	Previous Brush
+	Next Brush	Next Brush
+	First Brush	First Brush
+	Last Brush	Last Brush
+	Preview size	Preview size
+	Memory Usage	Memory Usage
+	Per-document RAM limit (MB)	Per-document RAM limit (MB)
+	Installed RAM: {ram} MB; this limit: {percent}%	Installed RAM: {ram} MB; this limit: {percent}%
+	Limits each open document's pixels plus History. Oldest undo states are discarded when the limit is exceeded.	Limits each open document's pixels plus History. Oldest undo states are discarded when the limit is exceeded.
+	Applies immediately when saved. Memory is not reserved in advance.	Applies immediately when saved. Memory is not reserved in advance.
+	With GPU Memory set to Automatic, this also limits the GPU layer budget. That budget is capped at one quarter of installed RAM and, when known, three eighths of the graphics card's memory, with a 512 MB minimum. Raising this limit beyond those caps does not increase the GPU budget.	With GPU Memory set to Automatic, this also limits the GPU layer budget. That budget is capped at one quarter of installed RAM and, when known, three eighths of the graphics card's memory, with a 512 MB minimum. Raising this limit beyond those caps does not increase the GPU budget.
+	Use	Use
+	In Front	In Front
+	Behind	Behind
+	DDS Options	DDS Options
+	Compression	Compression
+	Generate Mipmaps	Generate Mipmaps
+	There is no color table to save.	There is no color table to save.
+@plural	Saved {n} color to {file}|Saved {n} colors to {file}	Saved {n} colors to {file}
+	GPU adapter	GPU adapter
+	Import Styles…	Import Styles…
+	Export Selected Styles…	Export Selected Styles…
+	Export Styles…	Export Styles…
+	{file} is not a style library (.asl)	{file} is not a style library (.asl)
+@plural	Imported {n} style from {file}|Imported {n} styles from {file}	Imported {n} styles from {file}
+@plural	Exported {n} style to {file}|Exported {n} styles to {file}	Exported {n} styles to {file}
+	Confirm or cancel the open action step dialog first	Confirm or cancel the open action step dialog first
+	Pro Medium Gray	Pro Medium Gray
+	Solarized	Solarized
+	Breeze	Breeze
+	Pro Light Gray	Pro Light Gray
+	Pro Light	Pro Light
+	Resize Windows to Fit	Resize Windows to Fit
+	EXR	EXR
+	Automatic paragraph direction	Automatic paragraph direction
+	Left-to-right paragraph direction	Left-to-right paragraph direction
+	Right-to-left paragraph direction	Right-to-left paragraph direction
+	Not rendered: this adjustment ({key}) is kept as imported.	Not rendered: this adjustment ({key}) is kept as imported.
+	Print preview image	Print preview image
+	Hue Cube	Hue Cube
+	Brightness Cube	Brightness Cube
+	Color Wheel	Color Wheel
+	RGB Sliders	RGB Sliders
+	HSB Sliders	HSB Sliders
+	CMYK Sliders	CMYK Sliders
+	Lab Sliders	Lab Sliders
+	Web Color Sliders	Web Color Sliders
+	Copy Color as HTML	Copy Color as HTML
+	Copy Color's Hex Code	Copy Color's Hex Code
+	RGB Spectrum	RGB Spectrum
+	CMYK Spectrum	CMYK Spectrum
+	Grayscale Ramp	Grayscale Ramp
+	Current Colors	Current Colors
+	Make Ramp Web Safe	Make Ramp Web Safe
+	The path was kept as the Work Path	The path was kept as the Work Path
+	The path was discarded	The path was discarded
+	Art History Brush Tool	Art History Brush Tool
+	Tight Short	Tight Short
+	Tight Medium	Tight Medium
+	Tight Long	Tight Long
+	Loose Medium	Loose Medium
+	Loose Long	Loose Long
+	Dab	Dab
+	Tight Curl	Tight Curl
+	Loose Curl	Loose Curl
+	Stylized dabs from a history state	Stylized dabs from a history state
+	Font size presets	Font size presets
+	Leading presets	Leading presets
+	Tracking presets	Tracking presets
+	Clear Selection	Clear Selection
+	Color Aware	Color Aware
+	Decontaminate Colors	Decontaminate Colors
+	Edge Detection	Edge Detection
+	Global Refinements	Global Refinements
+	High Quality Preview	High Quality Preview
+	Object Aware	Object Aware
+	Real-Time Refinement	Real-Time Refinement
+	Refine Edge Brush Tool	Refine Edge Brush Tool
+	Refine Hair	Refine Hair
+	Refine Mode	Refine Mode
+	Remember Settings	Remember Settings
+	View Mode	View Mode
+	Object Aware needs a segmentation model, which isn't available yet	Object Aware needs a segmentation model, which isn't available yet
+	Refine Hair needs hair detection, which isn't available yet	Refine Hair needs hair detection, which isn't available yet
+	Select and Mask was closed: its document is no longer the active one	Select and Mask was closed: its document is no longer the active one
+	Select and Mask was closed: another layer was selected	Select and Mask was closed: another layer was selected
+	Drag to move the selected path	Drag to move the selected path
+	Edit Brush…	Edit Brush…

@@ -11,6 +11,7 @@ contextual, command-ID and plural translations; missing entries fall back to Eng
 | English | `en` | one / other |
 | 简体中文 | `zh-hans` | one form |
 | 日本語 | `ja` | one form |
+| ქართული | `ka` | one form |
 | 한국어 | `ko` | one form |
 | Русский | `ru` | one / few / many |
 | Українська | `uk` | one / few / many (teens use many) |
